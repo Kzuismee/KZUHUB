@@ -1,5 +1,5 @@
 -- language: Luau, file: src/ui.lua, target: KzuHUB
--- *KzuHUB — dark + theme accent. 4 màu: Đỏ/Xanh/Vàng/Tím. Dropdown ở Config, live-apply. Giữ nguyên API surface.*
+-- *KzuHUB UI — theme 4 màu, icon ":3", minimize về ":3"*
 
 local UIS   = game:GetService("UserInputService")
 local Tween = game:GetService("TweenService")
@@ -13,6 +13,7 @@ UI._currentSea       = "Sea1"
 UI._seaHooks         = {}
 UI._themeAppliers    = {}
 UI._themePickerAdded = false
+UI.TR                = {}
 
 local function register(page, title, api)
     if page and title and api and api.Get and api.Set then
@@ -25,7 +26,101 @@ local function seaMatches(tag, sea)
     return tag == sea or (tag:find(sea, 1, true) ~= nil)
 end
 
--- ========== THEMES ==========
+UI.TR = {
+    ["ข้อมูล"]              = "Thông tin",
+    ["ฟาร์ม"]               = "Farm",
+    ["ฟาร์ม 2"]             = "Farm 2",
+    ["ฟาร์ม 3"]             = "Farm 3",
+    ["ต่อสู้ (PVP)"]        = "Đấu (PVP)",
+    ["วาร์ป"]               = "Dịch chuyển",
+    ["เดินทางข้ามทะเล"]     = "Đổi biển",
+    ["ผลไม้"]               = "Trái",
+    ["ร้านค้า"]             = "Shop",
+    ["ร้านค้า 2"]           = "Shop 2",
+    ["ร้านค้า 3"]           = "Shop 3",
+    ["เรด / อีเวนต์"]       = "Raid / Sự kiện",
+    ["พิเศษ"]               = "Nâng cao",
+    ["ผู้เล่น"]             = "Người chơi",
+    ["ตั้งค่า"]             = "Cài đặt",
+    ["บันทึก"]              = "Log",
+    ["เปิด"]                = "Bật",
+    ["ปิด"]                 = "Tắt",
+    ["เปิดใช้งาน"]          = "Bật",
+    ["ความเร็ว"]            = "Tốc độ",
+    ["พลังกระโดด"]          = "Lực nhảy",
+    ["วาร์ปไป"]             = "Dịch tới",
+    ["เลือก"]               = "Chọn",
+    ["เริ่ม"]               = "Bắt đầu",
+    ["หยุด"]                = "Dừng",
+    ["อัตโนมัติ"]           = "Tự động",
+    ["ออโต้"]               = "Tự động",
+    ["บอส"]                 = "Boss",
+    ["เลเวล"]               = "Cấp",
+    ["ร้าน"]                = "Shop",
+    ["ซื้อ"]                = "Mua",
+    ["เกิด"]                = "Hồi sinh",
+    ["ตาย"]                 = "Chết",
+    ["เลือด"]               = "Máu",
+    ["ดาเมจ"]               = "Sát thương",
+    ["ความเสียหาย"]         = "Sát thương",
+    ["ระยะ"]                = "Tầm",
+    ["ความเร็วโจมตี"]       = "Tốc đánh",
+    ["โจมตี"]               = "Đánh",
+    ["รุม"]                 = "Đánh tụ",
+    ["ฟาร์มเลเวล"]          = "Farm cấp",
+    ["ฟาร์มบอส"]            = "Farm boss",
+    ["เก็บของ"]             = "Nhặt đồ",
+    ["ขาย"]                 = "Bán",
+    ["รายการ"]              = "Danh sách",
+    ["เปิดเมนู"]             = "Mở menu",
+    ["ปิดเมนู"]              = "Đóng menu",
+    ["แสดง"]                = "Hiển thị",
+    ["ซ่อน"]                = "Ẩn",
+    ["สี"]                  = "Màu",
+    ["ขนาด"]                = "Kích cỡ",
+    ["ตำแหน่ง"]             = "Vị trí",
+    ["ความสูง"]             = "Độ cao",
+    ["บิน"]                 = "Bay",
+    ["เดินบนน้ำ"]           = "Đi trên nước",
+    ["ลอดทะลุ"]             = "Xuyên tường",
+    ["ไม่ตาย"]              = "Bất tử",
+    ["กล้อง"]               = "Camera",
+    ["เสียง"]               = "Âm thanh",
+    ["환생"]                = "Tái sinh",
+    ["เลือกผลไม้"]          = "Chọn trái",
+    ["ผลไม้สุ่ม"]           = "Trái ngẫu nhiên",
+    ["หลอม"]                = "Luyện",
+    ["ปลุก"]                = "Thức tỉnh",
+    ["ท่าไม้ตาย"]           = "Chiêu cuối",
+    ["สกิล"]                = "Kỹ năng",
+    ["อาวุธ"]               = "Vũ khí",
+    ["ดาบ"]                 = "Kiếm",
+    ["ปืน"]                 = "Súng",
+    ["มีด"]                 = "Dao",
+    ["주먹"]                = "Nắm đấm",
+}
+
+local function tr(s)
+    if type(s) ~= "string" then return s end
+    local v = UI.TR[s]
+    if v then return v end
+    local out = s
+    for k, v2 in pairs(UI.TR) do
+        if out:find(k, 1, true) then
+            out = out:gsub(k, v2)
+        end
+    end
+    return out
+end
+UI.tr = tr
+
+function UI.addTranslations(tbl)
+    if type(tbl) ~= "table" then return end
+    for k, v in pairs(tbl) do
+        UI.TR[k] = v
+    end
+end
+
 local THEMES = {
     ["Đỏ"]   = { accent = Color3.fromRGB(230,  70,  90), glow = Color3.fromRGB(180,  40,  60) },
     ["Xanh"] = { accent = Color3.fromRGB( 70, 200, 255), glow = Color3.fromRGB( 45, 150, 220) },
@@ -68,9 +163,8 @@ function UI.setTheme(name)
 end
 function UI.getTheme() return UI._currentTheme end
 
-local TOGGLE_KEY         = Enum.KeyCode.RightShift
-local TOGGLE_ICON        = "rbxthumb://type=Asset&id=137991933013870&w=420&h=420"
-local TOGGLE_ICON_DIRECT = "rbxassetid://137991933013870"
+local TOGGLE_KEY = Enum.KeyCode.RightShift
+local ICON_TEXT  = ":3"
 
 local TAB_LABELS = {
     Info             = "Thông tin",
@@ -145,22 +239,26 @@ function UI.build(Core)
         quickGui:Destroy()
     end)
 
-    -- ========== QUICK TOGGLE ICON ==========
-    local quickToggle = new("ImageButton", {
+    -- ========== QUICK TOGGLE — ":3" thay vì icon ==========
+    local quickToggle = new("TextButton", {
         Name = "OpenCloseIcon",
-        Image = TOGGLE_ICON,
-        ImageColor3 = C.text,
+        Text = ICON_TEXT,
+        Font = Enum.Font.GothamBold,
+        TextSize = 18,
+        TextColor3 = C.text,
         AutoButtonColor = true,
         BackgroundColor3 = C.panel,
         BorderSizePixel = 0,
         AnchorPoint = Vector2.new(1, 1),
         Position = UDim2.new(1, -18, 1, -18),
         Size = UDim2.fromOffset(46, 46),
-        ScaleType = Enum.ScaleType.Fit,
     }, quickGui)
     corner(quickToggle, 13)
     local qStroke = stroke(quickToggle, C.glow, 2, 0.1)
-    regTheme(function() qStroke.Color = C.glow end)
+    regTheme(function()
+        qStroke.Color = C.glow
+        quickToggle.TextColor3 = C.text
+    end)
     gradient(quickToggle, Color3.fromRGB(24, 32, 44), Color3.fromRGB(14, 20, 30), 135)
 
     local qDragging, qMoved, qStart, qPos = false, false, nil, nil
@@ -238,6 +336,7 @@ function UI.build(Core)
     }, header)
     regTheme(function() headerLine.BackgroundColor3 = C.glow end)
 
+    -- Logo ":3"
     local logoWrap = new("Frame", {
         Name = "Logo",
         BackgroundColor3 = C.panel,
@@ -250,26 +349,19 @@ function UI.build(Core)
     regTheme(function() logoStroke.Color = C.glow end)
     gradient(logoWrap, Color3.fromRGB(28, 38, 52), Color3.fromRGB(16, 22, 30), 135)
 
-    new("ImageLabel", {
-        Name = "LogoImage",
-        Image = TOGGLE_ICON,
-        ImageColor3 = C.text,
+    local logoText = new("TextLabel", {
+        Name = "LogoText",
+        Text = ICON_TEXT,
+        Font = Enum.Font.GothamBold,
+        TextSize = 16,
+        TextColor3 = C.accent,
         BackgroundTransparency = 1,
-        Size = UDim2.fromScale(0.78, 0.78),
-        Position = UDim2.fromScale(0.11, 0.11),
-        ScaleType = Enum.ScaleType.Fit,
+        Size = UDim2.fromScale(1, 1),
+        TextXAlignment = Enum.TextXAlignment.Center,
+        TextYAlignment = Enum.TextYAlignment.Center,
         ZIndex = 2,
     }, logoWrap)
-    new("ImageLabel", {
-        Name = "LogoImageDirect",
-        Image = TOGGLE_ICON_DIRECT,
-        ImageColor3 = C.text,
-        BackgroundTransparency = 1,
-        Size = UDim2.fromScale(0.78, 0.78),
-        Position = UDim2.fromScale(0.11, 0.11),
-        ScaleType = Enum.ScaleType.Fit,
-        ZIndex = 2,
-    }, logoWrap)
+    regTheme(function() logoText.TextColor3 = C.accent end)
 
     local titleLbl = new("TextLabel", {
         Name = "Title",
@@ -286,7 +378,7 @@ function UI.build(Core)
 
     new("TextLabel", {
         Name = "Subtitle",
-        Text = "Bản Việt hóa  •  Custom UI",
+        Text = "Blox Fruits Hub",
         Font = Enum.Font.GothamBold,
         TextSize = 11,
         TextColor3 = C.dim,
@@ -296,16 +388,18 @@ function UI.build(Core)
         Position = UDim2.fromOffset(58, 32),
     }, header)
 
-    local toggleIcon = new("ImageButton", {
+    -- ToggleIcon ":3"
+    local toggleIcon = new("TextButton", {
         Name = "ToggleIcon",
-        Image = TOGGLE_ICON,
-        ImageColor3 = C.text,
+        Text = ICON_TEXT,
+        Font = Enum.Font.GothamBold,
+        TextSize = 14,
+        TextColor3 = C.text,
         AutoButtonColor = true,
         BackgroundColor3 = C.panel,
         BorderSizePixel = 0,
         Size = UDim2.fromOffset(30, 30),
         Position = UDim2.new(1, -132, 0, 13),
-        ScaleType = Enum.ScaleType.Fit,
     }, header)
     corner(toggleIcon, 8)
     local toggleIconStroke = stroke(toggleIcon, C.glow, 1.5, 0.2)
@@ -416,19 +510,43 @@ function UI.build(Core)
         end
     end))
 
-    -- ========== MIN/CLOSE ==========
+    -- ========== MINIMIZE OVERLAY — ":3" ==========
+    local minOverlay = new("TextButton", {
+        Name = "MinOverlay",
+        Text = ICON_TEXT,
+        Font = Enum.Font.GothamBold,
+        TextSize = 24,
+        TextColor3 = C.accent,
+        BackgroundTransparency = 1,
+        Visible = false,
+        Size = UDim2.new(1, 0, 1, 0),
+        ZIndex = 10,
+        AutoButtonColor = false,
+        TextXAlignment = Enum.TextXAlignment.Center,
+        TextYAlignment = Enum.TextYAlignment.Center,
+    }, root)
+    regTheme(function() minOverlay.TextColor3 = C.accent end)
+
     local minimized = false
-    Core.track(minBtn.MouseButton1Click:Connect(function()
-        minimized = not minimized
+    local function setMinimized(v)
+        minimized = v and true or false
         side.Visible    = not minimized
         content.Visible = not minimized
+        header.Visible  = not minimized
+        minOverlay.Visible = minimized
         tween(root, 0.18, {
-            Size = minimized and UDim2.new(0, 640, 0, 56) or UDim2.fromOffset(640, 430),
+            Size = minimized and UDim2.fromOffset(100, 50) or UDim2.fromOffset(640, 430),
         })
         tween(halo, 0.18, {
-            Size = minimized and UDim2.new(0, 652, 0, 64) or UDim2.fromOffset(652, 442),
+            Size = minimized and UDim2.fromOffset(112, 62) or UDim2.fromOffset(652, 442),
         })
+    end
+
+    Core.track(minBtn.MouseButton1Click:Connect(function() setMinimized(true) end))
+    Core.track(minOverlay.MouseButton1Click:Connect(function()
+        if minimized then setMinimized(false) end
     end))
+
     Core.track(closeBtn.MouseButton1Click:Connect(function() Core.unload() end))
     Core.track(UIS.InputBegan:Connect(function(i, gpe)
         if not gpe and i.KeyCode == TOGGLE_KEY then
@@ -440,7 +558,6 @@ function UI.build(Core)
     return UI
 end
 
--- ========== TAB ==========
 function UI.addTab(name, desc, sea)
     local btn = new("TextButton", {
         Name = name,
@@ -455,7 +572,7 @@ function UI.addTab(name, desc, sea)
 
     new("TextLabel", {
         Name = "Name",
-        Text = TAB_LABELS[name] or name,
+        Text = TAB_LABELS[name] or tr(name),
         Font = Enum.Font.GothamBold,
         TextSize = 13,
         TextColor3 = C.text,
@@ -467,7 +584,7 @@ function UI.addTab(name, desc, sea)
 
     new("TextLabel", {
         Name = "Desc",
-        Text = desc or "",
+        Text = tr(desc or ""),
         Font = Enum.Font.GothamBold,
         TextSize = 11,
         TextColor3 = C.dim,
@@ -517,7 +634,8 @@ function UI.refreshTabs()
     local firstVisible
     for name, t in pairs(UI.tabs) do
         local seaOk = seaMatches(t.sea, UI._currentSea)
-        local sOk = UI._searchQ == "" or (name:lower():find(UI._searchQ, 1, true) ~= nil)
+        local display = (TAB_LABELS[name] or tr(name)):lower()
+        local sOk = UI._searchQ == "" or display:find(UI._searchQ, 1, true) ~= nil
         t.button.Visible = seaOk and sOk
         if seaOk and sOk then firstVisible = firstVisible or name end
     end
@@ -560,7 +678,6 @@ regTheme(function()
     end
 end)
 
--- ========== ROW BASE ==========
 local function rowBase(page, h, title, desc)
     local f = new("Frame", {
         BackgroundTransparency = 1,
@@ -568,7 +685,7 @@ local function rowBase(page, h, title, desc)
     }, page)
     new("TextLabel", {
         Name = "Title",
-        Text = title or "",
+        Text = tr(title or ""),
         Font = Enum.Font.GothamBold,
         TextSize = 14,
         TextColor3 = C.text,
@@ -580,7 +697,7 @@ local function rowBase(page, h, title, desc)
     if desc then
         new("TextLabel", {
             Name = "Desc",
-            Text = desc,
+            Text = tr(desc),
             Font = Enum.Font.GothamBold,
             TextSize = 12,
             TextColor3 = C.dim,
@@ -607,7 +724,7 @@ function UI.section(page, title)
         Size = UDim2.new(1, 0, 0, 28),
     }, page)
     local lbl = new("TextLabel", {
-        Text = title,
+        Text = tr(title),
         Font = Enum.Font.GothamBold,
         TextSize = 11,
         TextColor3 = C.accent,
@@ -768,7 +885,7 @@ function UI.dropdown(page, title, desc, options, cb, default)
 
     local current = default or options[1]
     local btn = new("TextButton", {
-        Text = tostring(current) .. "  ▾",
+        Text = tostring(tr(current)) .. "  ▾",
         Font = Enum.Font.GothamBold,
         TextSize = 13,
         TextColor3 = C.text,
@@ -804,13 +921,13 @@ function UI.dropdown(page, title, desc, options, cb, default)
 
     function api.Set(opt)
         current = opt
-        btn.Text = tostring(opt) .. "  ▾"
+        btn.Text = tostring(tr(opt)) .. "  ▾"
         if cb then cb(opt) end
     end
 
     for _, opt in ipairs(options) do
         local o = new("TextButton", {
-            Text = "  " .. opt,
+            Text = "  " .. tostring(tr(opt)),
             Font = Enum.Font.GothamBold,
             TextSize = 12,
             TextColor3 = C.text,
@@ -857,7 +974,7 @@ function UI.stat(page, label)
     }, page)
     corner(f, 6)
     new("TextLabel", {
-        Text = label,
+        Text = tr(label),
         Font = Enum.Font.GothamBold,
         TextSize = 13,
         TextColor3 = C.dim,
@@ -884,7 +1001,7 @@ end
 function UI.textbox(page, placeholder, cb)
     local f = rowBase(page, 44)
     local box = new("TextBox", {
-        PlaceholderText = placeholder or "",
+        PlaceholderText = tr(placeholder or ""),
         Text = "",
         ClearTextOnFocus = false,
         Font = Enum.Font.GothamBold,
@@ -946,7 +1063,7 @@ function UI.notify(text, duration)
         UI._toasts = holder
     end
     local t = new("TextLabel", {
-        Text = "  " .. text,
+        Text = "  " .. tr(text),
         Font = Enum.Font.GothamBold,
         TextSize = 13,
         TextColor3 = C.text,
