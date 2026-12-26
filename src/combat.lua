@@ -237,7 +237,7 @@ function M.aimWeaponAllowed()
 end
 
 local function playerOptions()
-    local out = { "อัตโนมัติ" }
+    local out = { "Tự động" }
     for _, p in ipairs(Players:GetPlayers()) do
         if p ~= LP then out[#out + 1] = p.Name end
     end
@@ -513,75 +513,75 @@ function M.init(Core, UI)
     end))
 
     local page = UI.page("PVP")
-    UI.toggle(page, "โจมตีผู้เล่นอัตโนมัติ", "โจมตีผู้เล่นที่อยู่ใกล้", false, function(s) M.setPlayerAuto(s) end)
-    UI.slider(page, "ระยะค้นหาผู้เล่น", "รัศมีตรวจจับผู้เล่น", 10, 200, M.config.playerRange, function(v) M.config.playerRange = v end)
-    UI.toggle(page, "โจมตีเร็ว", "ลดเวลาหน่วงระหว่างการโจมตี", M.config.fast, function(s) M.config.fast = s end)
-    UI.toggle(page, "โจมตีผู้เล่นระหว่างฟาร์ม", "โจมตีผู้เล่นใกล้ตัวขณะฟาร์ม", M.config.targetPlayers, function(s) M.config.targetPlayers = s end)
+    UI.toggle(page, "Tự động tấn công người chơi", "Tấn công người chơi ở gần", false, function(s) M.setPlayerAuto(s) end)
+    UI.slider(page, "Tầm tìm người chơi", "Bán kính phát hiện người chơi", 10, 200, M.config.playerRange, function(v) M.config.playerRange = v end)
+    UI.toggle(page, "Đánh nhanh", "Giảm thời gian trễ giữa các đòn đánh", M.config.fast, function(s) M.config.fast = s end)
+    UI.toggle(page, "Tấn công người chơi khi farm", "Tấn công người chơi gần khi farm", M.config.targetPlayers, function(s) M.config.targetPlayers = s end)
 
-    UI.section(page, "ออร่าโจมตี")
-    UI.toggle(page, "ออร่าโจมตี", "โจมตีทุกเป้าหมายในระยะ (ม็อบและผู้เล่น)", false, function(s) M.setAura(s) end)
-    UI.slider(page, "ระยะออร่า", "รัศมีโจมตี", 10, 200, M.config.auraRange, function(v) M.config.auraRange = v end)
-    UI.toggle(page, "ตรวจแนวสายตา", "โจมตีเฉพาะเป้าหมายที่มองเห็น", M.config.losCheck, function(s) M.config.losCheck = s end)
+    UI.section(page, "Hào quang đánh")
+    UI.toggle(page, "Hào quang đánh", "Tấn công mọi mục tiêu trong tầm (Mob và người chơi)", false, function(s) M.setAura(s) end)
+    UI.slider(page, "Tầm hào quang", "Bán kính đánh", 10, 200, M.config.auraRange, function(v) M.config.auraRange = v end)
+    UI.toggle(page, "Kiểm tra đường ngắm", "Chỉ tấn công mục tiêu nhìn thấy", M.config.losCheck, function(s) M.config.losCheck = s end)
 
-    UI.section(page, "ระบบเล็งเป้าอัตโนมัติ")
-    UI.toggle(page, "เล็งเป้าอัตโนมัติ", "เปิดแล้วล็อกเป้าเองทันที ไม่ต้องหันกล้องไปก่อน", false, function(s)
+    UI.section(page, "Hệ thống tự động ngắm")
+    UI.toggle(page, "Tự động ngắm", "Đã bật, tự động khóa mục tiêu ngay Không cần xoay camera trước", false, function(s)
         M.config.aim = s
         if not s then M._aimLockedTarget = nil end
     end)
-    UI.dropdown(page, "เลือกผู้เล่น", "เลือกผู้เล่นที่ต้องการล็อก หรือใช้อัตโนมัติ", playerOptions(), function(s)
-        if s == "อัตโนมัติ" then
+    UI.dropdown(page, "Chọn người chơi", "Chọn người chơi muốn khóa Hoặc dùng tự động", playerOptions(), function(s)
+        if s == "Tự động" then
             M.config.aimMode, M.config.selectedPlayer = "Auto", ""
         else
             M.config.aimMode, M.config.selectedPlayer = "Selected", s
             M._aimLockedTarget = nil
         end
     end)
-    UI.toggle(page, "ล็อกเป้าหมายค้าง", "ไม่เปลี่ยนเป้าหมายจนกว่าเป้าหมายจะตายหรือออกนอกระยะ", M.config.stickyAim, function(s)
+    UI.toggle(page, "Khóa mục tiêu cố định", "Không đổi mục tiêu cho đến khi mục tiêu chết hoặc ra khỏi tầm", M.config.stickyAim, function(s)
         M.config.stickyAim = s
         if not s then M._aimLockedTarget = nil end
     end)
-    UI.dropdown(page, "เป้าหมายที่เล็ง", "เลือกสิ่งที่กล้องจะติดตาม", { "ผู้เล่น", "ม็อบ", "ใกล้สุด" }, function(s)
-        M.config.aimTarget = ({ ["ผู้เล่น"] = "Players", ["ม็อบ"] = "Mobs", ["ใกล้สุด"] = "Nearest" })[s] or "Players"
+    UI.dropdown(page, "Mục tiêu đang ngắm", "Chọn thứ camera theo dõi", { "Người chơi", "Mob", "Gần nhất" }, function(s)
+        M.config.aimTarget = ({ ["Người chơi"] = "Players", ["Mob"] = "Mobs", ["Gần nhất"] = "Nearest" })[s] or "Players"
     end)
-    UI.slider(page, "ระยะเล็ง", "ระยะไกลสุดของเป้าหมาย", 25, 500, M.config.aimRange, function(v) M.config.aimRange = v end)
-    UI.slider(page, "ความนุ่มนวล", "ค่ายิ่งต่ำ กล้องยิ่งหมุนช้า", 3, 100, math.floor(M.config.aimSmooth * 100), function(v) M.config.aimSmooth = v / 100 end)
-    UI.section(page, "ประเภทอาวุธที่ให้ Aimbot ล็อก")
-    UI.toggle(page, "ล็อกตอนใช้หมัด", "ให้ Aimbot ทำงานเมื่อใช้หมัด", M.config.aimWeapons.Melee, function(s) M.config.aimWeapons.Melee = s end)
-    UI.toggle(page, "ล็อกตอนใช้ปืน", "ให้ Aimbot ทำงานเมื่อใช้ปืน", M.config.aimWeapons.Gun, function(s) M.config.aimWeapons.Gun = s end)
-    UI.toggle(page, "ล็อกตอนใช้ดาบ", "ให้ Aimbot ทำงานเมื่อใช้ดาบ", M.config.aimWeapons.Sword, function(s) M.config.aimWeapons.Sword = s end)
-    UI.toggle(page, "ล็อกตอนใช้ผลไม้", "ให้ Aimbot ทำงานเมื่อใช้ผลไม้", M.config.aimWeapons.Fruit, function(s) M.config.aimWeapons.Fruit = s end)
+    UI.slider(page, "Tầm ngắm", "Tầm xa tối đa của mục tiêu", 25, 500, M.config.aimRange, function(v) M.config.aimRange = v end)
+    UI.slider(page, "Độ mượt", "Giá trị càng thấp Camera quay càng chậm", 3, 100, math.floor(M.config.aimSmooth * 100), function(v) M.config.aimSmooth = v / 100 end)
+    UI.section(page, "Loại vũ khí cung cấp Aimbot Khóa")
+    UI.toggle(page, "Khóa khi dùng nắm đấm", "cho Aimbot Hoạt động khi dùng nắm đấm", M.config.aimWeapons.Melee, function(s) M.config.aimWeapons.Melee = s end)
+    UI.toggle(page, "Khóa khi dùng súng", "cho Aimbot Hoạt động khi dùng súng", M.config.aimWeapons.Gun, function(s) M.config.aimWeapons.Gun = s end)
+    UI.toggle(page, "Khóa khi dùng kiếm", "cho Aimbot Hoạt động khi dùng kiếm", M.config.aimWeapons.Sword, function(s) M.config.aimWeapons.Sword = s end)
+    UI.toggle(page, "Khóa khi dùng trái", "cho Aimbot Hoạt động khi dùng trái", M.config.aimWeapons.Fruit, function(s) M.config.aimWeapons.Fruit = s end)
 
-    UI.section(page, "ใช้สกิลอัตโนมัติ")
-    UI.toggle(page, "ใช้สกิลอัตโนมัติ", "กดปุ่มสกิลให้อัตโนมัติ", false, function(s) M.setAutoClick(s) end)
+    UI.section(page, "Tự động dùng kỹ năng")
+    UI.toggle(page, "Tự động dùng kỹ năng", "Tự động nhấn nút kỹ năng", false, function(s) M.setAutoClick(s) end)
     for _, k in ipairs({ "Z", "X", "C", "V", "F" }) do
-        UI.toggle(page, "ใช้ปุ่ม " .. k, "รวมปุ่ม " .. k .. " ในการกดวน", M.config.keys[k], function(s) M.config.keys[k] = s end)
+        UI.toggle(page, "Dùng nút " .. k, "Gộp nút " .. k .. " Trong lúc nhấn lặp", M.config.keys[k], function(s) M.config.keys[k] = s end)
     end
-    UI.slider(page, "ช่วงห่างการใช้สกิล (มิลลิวินาที)", "เวลาหน่วงระหว่างการกดแต่ละชุด", 100, 1000, math.floor(M.config.clickInterval * 1000), function(v) M.config.clickInterval = v / 1000 end)
+    UI.slider(page, "Khoảng cách dùng kỹ năng (Mili giây)", "Thời gian trễ giữa mỗi lần nhấn", 100, 1000, math.floor(M.config.clickInterval * 1000), function(v) M.config.clickInterval = v / 1000 end)
 
-    UI.section(page, "ผู้เล่น")
-    UI.toggle(page, "ติดตามผู้เล่นใกล้สุด", "วาร์ปไปด้านหลังผู้เล่นที่ใกล้ที่สุด", false, function(s) M.setFollow(s) end)
-    UI.toggle(page, "1v1 (โจมตีเป้าหมาย)", "โจมตีผู้เล่นที่กำลังติดตาม", false, function(s) M.config.attack1v1 = s end)
-    UI.toggle(page, "ดูผู้เล่นใกล้สุด", "เปลี่ยนกล้องไปยังผู้เล่นที่ใกล้ที่สุด", false, function(s) M.config.spectate = s end)
-    UI.button(page, "ดูรหัสการโจมตี", "hitId จากการโจมตีจริงครั้งล่าสุด", function()
-        UI.notify(M.lastHitId and ("รหัสการโจมตี: " .. tostring(M.lastHitId)) or "ยังไม่มีรหัส ลองโจมตีจริงก่อน")
+    UI.section(page, "Người chơi")
+    UI.toggle(page, "Theo dõi người chơi gần nhất", "Dịch chuyển ra sau người chơi gần nhất", false, function(s) M.setFollow(s) end)
+    UI.toggle(page, "1v1 (Tấn công mục tiêu)", "Tấn công người chơi đang theo dõi", false, function(s) M.config.attack1v1 = s end)
+    UI.toggle(page, "Xem người chơi gần nhất", "Đổi camera tới người chơi gần nhất", false, function(s) M.config.spectate = s end)
+    UI.button(page, "Xem mã đòn đánh", "hitId Từ đòn đánh thực tế gần nhất", function()
+        UI.notify(M.lastHitId and ("Mã đòn đánh: " .. tostring(M.lastHitId)) or "Chưa có mã Thử đánh thật trước")
     end)
 
-    UI.section(page, "ล่าค่าหัวอัตโนมัติ V4")
-    UI.toggle(page, "ล่าค่าหัวอัตโนมัติ", "ตามล่าผู้เล่น วาร์ปไปโจมตี และมีระบบป้องกัน", false, function(s) M.setBounty(s) end)
-    UI.dropdown(page, "ทีมเป้าหมาย", "เลือกทีมที่จะล่า", { "ทั้งสองทีม", "โจรสลัด", "ทหารเรือ" }, function(s)
-        M.bounty.team = ({ ["ทั้งสองทีม"] = "Both", ["โจรสลัด"] = "Pirates", ["ทหารเรือ"] = "Marines" })[s] or "Both"
+    UI.section(page, "Tự động săn tiền thưởng V4")
+    UI.toggle(page, "Tự động săn tiền thưởng", "Truy sát người chơi Dịch chuyển tới đánh và có hệ thống phòng thủ", false, function(s) M.setBounty(s) end)
+    UI.dropdown(page, "Đội mục tiêu", "Chọn đội để săn", { "Cả hai đội", "Hải tặc", "Hải quân" }, function(s)
+        M.bounty.team = ({ ["Cả hai đội"] = "Both", ["Hải tặc"] = "Pirates", ["Hải quân"] = "Marines" })[s] or "Both"
     end)
-    UI.dropdown(page, "วิธีเลือกเป้าหมาย", "วิธีจัดลำดับเป้าหมาย", { "ใกล้สุด", "พลังชีวิตต่ำสุด" }, function(s)
-        M.bounty.method = ({ ["ใกล้สุด"] = "Nearest", ["พลังชีวิตต่ำสุด"] = "Lowest HP" })[s] or "Nearest"
+    UI.dropdown(page, "Cách chọn mục tiêu", "Cách sắp xếp mục tiêu", { "Gần nhất", "HP tối thiểu" }, function(s)
+        M.bounty.method = ({ ["Gần nhất"] = "Nearest", ["HP tối thiểu"] = "Lowest HP" })[s] or "Nearest"
     end)
-    UI.toggle(page, "ไม่โจมตีเพื่อน", "ข้ามเพื่อน Roblox ของคุณ", M.bounty.noFriends, function(s) M.bounty.noFriends = s end)
-    UI.toggle(page, "ไม่โจมตีคนถือถ้วย", "ข้ามผู้เล่นที่ถือ Cup ซึ่งอยู่ในสถานะพักรบ", M.bounty.noCup, function(s) M.bounty.noCup = s end)
-    UI.toggle(page, "ต้านสถานะมึน", "แก้ PlatformStand และ attribute มึน", false, function(s) M.setNoStun(s) end)
-    UI.toggle(page, "หลบ Ken", "พยายามโจมตีจากด้านหลังหรือด้านบน", M.bounty.invisKen, function(s) M.bounty.invisKen = s end)
-    UI.toggle(page, "แชตหลังสังหาร", "ส่งข้อความเมื่อเป้าหมายตาย", M.bounty.chatKill, function(s) M.bounty.chatKill = s end)
-    UI.textbox(page, "ข้อความหลังสังหาร (ค่าเริ่มต้น: gg)", function(t) M.bounty.chatMsg = (t ~= "" and t) or "gg" end)
-    UI.slider(page, "จุดถอยเมื่อ HP ต่ำ (%)", "ถอยเมื่อพลังชีวิตต่ำกว่าค่านี้", 0, 100, M.bounty.safePct, function(v) M.bounty.safePct = v end)
-    UI.slider(page, "เวลาสูงสุดต่อเป้าหมาย (วินาที)", "เปลี่ยนเป้าหมายเมื่อครบเวลานี้", 5, 60, M.bounty.maxTime, function(v) M.bounty.maxTime = v end)
+    UI.toggle(page, "Không tấn công bạn bè", "Bỏ qua bạn bè Roblox Của bạn", M.bounty.noFriends, function(s) M.bounty.noFriends = s end)
+    UI.toggle(page, "Không tấn công người cầm cúp", "Bỏ qua người chơi đang cầm Cup Đang ở trạng thái nghỉ chiến đấu", M.bounty.noCup, function(s) M.bounty.noCup = s end)
+    UI.toggle(page, "Chống choáng", "Sửa PlatformStand và attribute Choáng", false, function(s) M.setNoStun(s) end)
+    UI.toggle(page, "Né Ken", "Cố gắng đánh từ sau hoặc trên cao", M.bounty.invisKen, function(s) M.bounty.invisKen = s end)
+    UI.toggle(page, "Chat sau khi hạ gục", "Gửi tin nhắn khi mục tiêu chết", M.bounty.chatKill, function(s) M.bounty.chatKill = s end)
+    UI.textbox(page, "Tin nhắn sau khi hạ gục (Giá trị mặc định: gg)", function(t) M.bounty.chatMsg = (t ~= "" and t) or "gg" end)
+    UI.slider(page, "Điểm rút lui khi HP Thấp (%)", "Rút lui khi HP dưới giá trị này", 0, 100, M.bounty.safePct, function(v) M.bounty.safePct = v end)
+    UI.slider(page, "Thời gian tối đa mỗi mục tiêu (Giây)", "Đổi mục tiêu khi hết thời gian này", 5, 60, M.bounty.maxTime, function(v) M.bounty.maxTime = v end)
 
     Core.register("combat", M)
     return M

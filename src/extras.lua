@@ -27,33 +27,33 @@ function M.init(Core, UI)
     local page = UI.page("Extras")
     if not page then return M end
 
-    UI.section(page, "เผ่า V4")
-    UI.button(page, "ตรวจความคืบหน้า V4", "แสดงความคืบหน้าเผ่า V4", function()
+    UI.section(page, "Chủng tộc V4")
+    UI.button(page, "Kiểm tra tiến độ V4", "Hiển thị tiến độ chủng tộc V4", function()
         local ok, v = call("RaceV4Progress", "Check")
-        UI.notify(ok and ("ความคืบหน้า V4: " .. tostring(v)) or "ระบบเผ่าผิดพลาด")
+        UI.notify(ok and ("Tiến độ V4: " .. tostring(v)) or "Lỗi hệ thống chủng tộc")
     end)
-    UI.button(page, "วาร์ปไปบททดสอบ V4", "วาร์ปไปบททดสอบเผ่า V4", function() call("RaceV4Progress", "Teleport") end)
-    UI.button(page, "อัปเกรด / ปลุกพลังเผ่า", "ซื้อการอัปเกรดเผาถัดไป (V2/V3)", function()
-        call("UpgradeRace", "Buy", 2); UI.notify("ส่งคำขออัปเกรดเผ่าแล้ว")
+    UI.button(page, "Dịch chuyển tới thử thách V4", "Dịch chuyển tới thử thách chủng tộc V4", function() call("RaceV4Progress", "Teleport") end)
+    UI.button(page, "Nâng cấp / Thức tỉnh chủng tộc", "Mua nâng cấp chủng tộc tiếp theo (V2/V3)", function()
+        call("UpgradeRace", "Buy", 2); UI.notify("Đã gửi yêu cầu nâng cấp chủng tộc")
     end)
-    UI.button(page, "สุ่มเผ่าใหม่", "สุ่มเผ่าใหม่ (ต้องมีไอเท็มสุ่ม)", function()
-        call("RerollRace"); UI.notify("ส่งคำขอสุ่มเผ่าแล้ว")
+    UI.button(page, "Quay chủng tộc mới", "Quay chủng tộc mới (Phải có vật phẩm ngẫu nhiên)", function()
+        call("RerollRace"); UI.notify("Đã gửi yêu cầu quay chủng tộc")
     end)
 
-    UI.section(page, "บอสพิเศษ")
-    UI.button(page, "เรียก Cake Prince", "เรียกบอส Cake Prince", function()
+    UI.section(page, "Boss đặc biệt")
+    UI.button(page, "Gọi Cake Prince", "Gọi Boss Cake Prince", function()
         local ok = call("CakePrinceSpawner", true)
-        UI.notify(ok and "เรียก Cake Prince แล้ว" or "เรียก Cake Prince ไม่สำเร็จ")
+        UI.notify(ok and "Gọi Cake Prince rồi" or "Gọi Cake Prince Không thành công")
     end)
-    UI.toggle(page, "Cake Prince อัตโนมัติ", "เรียก Cake Prince แล้วฟาร์มต่อ", false, function(s)
-        if s then call("CakePrinceSpawner", true); task.wait(0.5); if not farmBoss("Cake Prince") then UI.notify("ไม่พบ Cake Prince ในรายชื่อบอส") end
+    UI.toggle(page, "Cake Prince Tự động", "Gọi Cake Prince rồi farm tiếp", false, function(s)
+        if s then call("CakePrinceSpawner", true); task.wait(0.5); if not farmBoss("Cake Prince") then UI.notify("Không tìm thấy Cake Prince Trong danh sách Boss") end
         else local farm = Core.modules.farm; if farm then farm.setBossFarm(false) end end
     end)
-    UI.button(page, "คุยกับ Indra", "เรียก rip_indra (บอสเรด)", function()
-        call("IndraTalk"); UI.notify("เรียก Indra แล้ว")
+    UI.button(page, "Nói chuyện với Indra", "Gọi rip_indra (Boss Raid)", function()
+        call("IndraTalk"); UI.notify("Gọi Indra rồi")
     end)
-    UI.toggle(page, "Rip Indra อัตโนมัติ", "คุยกับ Indra แล้วฟาร์ม rip_indra", false, function(s)
-        if s then call("IndraTalk"); task.wait(0.5); if not farmBoss("rip_indra") then UI.notify("ไม่พบ rip_indra ในรายชื่อบอส") end
+    UI.toggle(page, "Rip Indra Tự động", "Nói chuyện với Indra rồi farm rip_indra", false, function(s)
+        if s then call("IndraTalk"); task.wait(0.5); if not farmBoss("rip_indra") then UI.notify("Không tìm thấy rip_indra Trong danh sách Boss") end
         else local farm = Core.modules.farm; if farm then farm.setBossFarm(false) end end
     end)
 

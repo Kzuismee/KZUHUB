@@ -209,76 +209,76 @@ local function seaMatches(tag, sea)
 end
 
 UI.TR = {
-    ["ข้อมูล"]              = "Thông tin",
-    ["ฟาร์ม"]               = "Farm",
-    ["ฟาร์ม 2"]             = "Farm 2",
-    ["ฟาร์ม 3"]             = "Farm 3",
-    ["ต่อสู้ (PVP)"]        = "Đấu (PVP)",
-    ["วาร์ป"]               = "Dịch chuyển",
-    ["เดินทางข้ามทะเล"]     = "Đổi biển",
-    ["ผลไม้"]               = "Trái",
-    ["ร้านค้า"]             = "Shop",
-    ["ร้านค้า 2"]           = "Shop 2",
-    ["ร้านค้า 3"]           = "Shop 3",
-    ["เรด / อีเวนต์"]       = "Raid / Sự kiện",
-    ["พิเศษ"]               = "Nâng cao",
-    ["ผู้เล่น"]             = "Người chơi",
-    ["ตั้งค่า"]             = "Cài đặt",
-    ["บันทึก"]              = "Log",
-    ["เปิด"]                = "Bật",
-    ["ปิด"]                 = "Tắt",
-    ["เปิดใช้งาน"]          = "Bật",
-    ["ความเร็ว"]            = "Tốc độ",
-    ["พลังกระโดด"]          = "Lực nhảy",
-    ["วาร์ปไป"]             = "Dịch tới",
-    ["เลือก"]               = "Chọn",
-    ["เริ่ม"]               = "Bắt đầu",
-    ["หยุด"]                = "Dừng",
-    ["อัตโนมัติ"]           = "Tự động",
-    ["ออโต้"]               = "Tự động",
-    ["บอส"]                 = "Boss",
-    ["เลเวล"]               = "Cấp",
-    ["ร้าน"]                = "Shop",
-    ["ซื้อ"]                = "Mua",
-    ["เกิด"]                = "Hồi sinh",
-    ["ตาย"]                 = "Chết",
-    ["เลือด"]               = "Máu",
-    ["ดาเมจ"]               = "Sát thương",
-    ["ความเสียหาย"]         = "Sát thương",
-    ["ระยะ"]                = "Tầm",
-    ["ความเร็วโจมตี"]       = "Tốc đánh",
-    ["โจมตี"]               = "Đánh",
-    ["รุม"]                 = "Đánh tụ",
-    ["ฟาร์มเลเวล"]          = "Farm cấp",
-    ["ฟาร์มบอส"]            = "Farm boss",
-    ["เก็บของ"]             = "Nhặt đồ",
-    ["ขาย"]                 = "Bán",
-    ["รายการ"]              = "Danh sách",
-    ["เปิดเมนู"]             = "Mở menu",
-    ["ปิดเมนู"]              = "Đóng menu",
-    ["แสดง"]                = "Hiển thị",
-    ["ซ่อน"]                = "Ẩn",
-    ["สี"]                  = "Màu",
-    ["ขนาด"]                = "Kích cỡ",
-    ["ตำแหน่ง"]             = "Vị trí",
-    ["ความสูง"]             = "Độ cao",
-    ["บิน"]                 = "Bay",
-    ["เดินบนน้ำ"]           = "Đi trên nước",
-    ["ลอดทะลุ"]             = "Xuyên tường",
-    ["ไม่ตาย"]              = "Bất tử",
-    ["กล้อง"]               = "Camera",
-    ["เสียง"]               = "Âm thanh",
+    ["Thông tin"]              = "Thông tin",
+    ["Farm"]               = "Farm",
+    ["Farm 2"]             = "Farm 2",
+    ["Farm 3"]             = "Farm 3",
+    ["Chiến đấu (PVP)"]        = "Đấu (PVP)",
+    ["Dịch chuyển"]               = "Dịch chuyển",
+    ["Di chuyển qua biển"]     = "Đổi biển",
+    ["Trái"]               = "Trái",
+    ["Cửa hàng"]             = "Shop",
+    ["Cửa hàng 2"]           = "Shop 2",
+    ["Cửa hàng 3"]           = "Shop 3",
+    ["Raid / Sự kiện"]       = "Raid / Sự kiện",
+    ["Đặc biệt"]               = "Nâng cao",
+    ["Người chơi"]             = "Người chơi",
+    ["Cài đặt"]             = "Cài đặt",
+    ["Lưu"]              = "Log",
+    ["Bật"]                = "Bật",
+    ["Tắt"]                 = "Tắt",
+    ["Bật"]          = "Bật",
+    ["Tốc độ"]            = "Tốc độ",
+    ["Lực nhảy"]          = "Lực nhảy",
+    ["Dịch tới"]             = "Dịch tới",
+    ["Chọn"]               = "Chọn",
+    ["Bắt đầu"]               = "Bắt đầu",
+    ["Dừng"]                = "Dừng",
+    ["Tự động"]           = "Tự động",
+    ["Tự động"]               = "Tự động",
+    ["Boss"]                 = "Boss",
+    ["Cấp"]               = "Cấp",
+    ["Shop"]                = "Shop",
+    ["Mua"]                = "Mua",
+    ["Hồi sinh"]                = "Hồi sinh",
+    ["Chết"]                 = "Chết",
+    ["Máu"]               = "Máu",
+    ["Sát thương"]               = "Sát thương",
+    ["Sát thương"]         = "Sát thương",
+    ["Tầm"]                = "Tầm",
+    ["Tốc độ đánh"]       = "Tốc đánh",
+    ["Tấn công"]               = "Đánh",
+    ["Đánh tụ"]                 = "Đánh tụ",
+    ["Farm cấp"]          = "Farm cấp",
+    ["Farm Boss"]            = "Farm boss",
+    ["Nhặt đồ"]             = "Nhặt đồ",
+    ["Bán"]                 = "Bán",
+    ["Danh sách"]              = "Danh sách",
+    ["Mở menu"]             = "Mở menu",
+    ["Đóng menu"]              = "Đóng menu",
+    ["Hiển thị"]                = "Hiển thị",
+    ["Ẩn"]                = "Ẩn",
+    ["Màu"]                  = "Màu",
+    ["Kích cỡ"]                = "Kích cỡ",
+    ["Vị trí"]             = "Vị trí",
+    ["Độ cao"]             = "Độ cao",
+    ["Bay"]                 = "Bay",
+    ["Đi trên nước"]           = "Đi trên nước",
+    ["Xuyên tường"]             = "Xuyên tường",
+    ["Bất tử"]              = "Bất tử",
+    ["Camera"]               = "Camera",
+    ["Âm thanh"]               = "Âm thanh",
     ["환생"]                = "Tái sinh",
-    ["เลือกผลไม้"]          = "Chọn trái",
-    ["ผลไม้สุ่ม"]           = "Trái ngẫu nhiên",
-    ["หลอม"]                = "Luyện",
-    ["ปลุก"]                = "Thức tỉnh",
-    ["ท่าไม้ตาย"]           = "Chiêu cuối",
-    ["สกิล"]                = "Kỹ năng",
-    ["อาวุธ"]               = "Vũ khí",
-    ["ดาบ"]                 = "Kiếm",
-    ["ปืน"]                 = "Súng",
-    ["มีด"]                 = "Dao",
+    ["Chọn trái"]          = "Chọn trái",
+    ["Trái ngẫu nhiên"]           = "Trái ngẫu nhiên",
+    ["Luyện"]                = "Luyện",
+    ["Thức tỉnh"]                = "Thức tỉnh",
+    ["Chiêu cuối"]           = "Chiêu cuối",
+    ["Kỹ năng"]                = "Kỹ năng",
+    ["Vũ khí"]               = "Vũ khí",
+    ["Kiếm"]                 = "Kiếm",
+    ["Súng"]                 = "Súng",
+    ["Dao"]                 = "Dao",
     ["주먹"]                = "Nắm đấm",
 }
 
@@ -1404,7 +1404,7 @@ function M.setAutoSecondSea(on)
         end
         local lv = playerLevel()
         if lv < M.secondSea.level then
-            finish(("ไปทะเลที่สองอัตโนมัติ: requires level %d (you are %d)"):format(M.secondSea.level, lv))
+            finish(("Tự động tới Biển 2: requires level %d (you are %d)"):format(M.secondSea.level, lv))
             return
         end
         M.go(M.secondSea.captain + Vector3.new(0, 4, 0))
@@ -1417,10 +1417,10 @@ function M.setAutoSecondSea(on)
         local c = commF()
         if c then
             local ok, res = pcall(function() return c:InvokeServer("TravelDressrosa") end)
-            if M._core then M._core.info("ไปทะเลที่สองอัตโนมัติ", "TravelDressrosa", "ok=" .. tostring(ok), tostring(res)) end
+            if M._core then M._core.info("Tự động tới Biển 2", "TravelDressrosa", "ok=" .. tostring(ok), tostring(res)) end
             finish("Traveling to the Second Sea...")
         else
-            finish("ไปทะเลที่สองอัตโนมัติ: remote missing")
+            finish("Tự động tới Biển 2: remote missing")
         end
     end)
 end
@@ -1437,16 +1437,16 @@ function M.setAutoThirdSea(on)
         end
         local lv = playerLevel()
         if lv < M.thirdSea.level then
-            finish(("ไปทะเลที่สามอัตโนมัติ: requires level %d (you are %d)"):format(M.thirdSea.level, lv))
+            finish(("Tự động tới Biển 3: requires level %d (you are %d)"):format(M.thirdSea.level, lv))
             return
         end
         local c = commF()
         if c then
             local ok, res = pcall(function() return c:InvokeServer("TravelZou") end)
-            if M._core then M._core.info("ไปทะเลที่สามอัตโนมัติ", "TravelZou", "ok=" .. tostring(ok), tostring(res)) end
+            if M._core then M._core.info("Tự động tới Biển 3", "TravelZou", "ok=" .. tostring(ok), tostring(res)) end
             finish("Traveling to the Third Sea...")
         else
-            finish("ไปทะเลที่สามอัตโนมัติ: remote missing")
+            finish("Tự động tới Biển 3: remote missing")
         end
     end)
 end
@@ -1472,20 +1472,20 @@ function M.init(Core, UI)
 
     local page = UI.page("Teleport")
 
-    UI.button(page, "แจ้งตำแหน่งปัจจุบัน", "แสดงและบันทึกพิกัดของคุณ", function()
+    UI.button(page, "Thông báo vị trí hiện tại", "Hiển thị và lưu tọa độ của bạn", function()
         local hrp = M.hrp()
-        if not hrp then UI.notify("ไม่พบตัวละคร"); return end
+        if not hrp then UI.notify("Không tìm thấy nhân vật"); return end
         local p = hrp.Position
         UI.notify(("X %.1f   Y %.1f   Z %.1f"):format(p.X, p.Y, p.Z))
         Core.info("pos", ("%.1f, %.1f, %.1f"):format(p.X, p.Y, p.Z))
     end)
 
-    UI.button(page, "ตั้งจุดเกิดที่นี่", "ตั้งจุดเกิดใหม่ที่ตำแหน่งนี้", function()
+    UI.button(page, "Đặt điểm hồi sinh tại đây", "Đặt điểm hồi sinh mới tại vị trí này", function()
         local c = commF()
-        if not c then UI.notify("ไม่พบระบบเกม"); return end
+        if not c then UI.notify("Không tìm thấy hệ thống game"); return end
         local ok, res = pcall(function() return c:InvokeServer("SetSpawnPoint") end)
         local done = ok and res ~= 0 and res ~= nil
-        UI.notify(done and "ตั้งจุดเกิดแล้ว" or "ตั้งจุดเกิดไม่สำเร็จ (ไกลจากจุดเกิดเกินไปหรือไม่)")
+        UI.notify(done and "Đã đặt điểm hồi sinh" or "Đặt điểm hồi sinh thất bại (Quá xa điểm hồi sinh hay không)")
         Core.info("SetSpawnPoint", "ok=" .. tostring(ok), tostring(res))
     end)
 
@@ -1497,18 +1497,18 @@ function M.init(Core, UI)
         for _, e in ipairs(list) do names[#names + 1] = e.name end
         local dd = UI.dropdown(page, label, hint, names, function(_) end)
         g[#g + 1] = dd.frame
-        local btn = UI.button(page, "ไปที่ " .. label, "วาร์ปไปที่นั่น", function()
+        local btn = UI.button(page, "Tới " .. label, "Dịch chuyển tới đó", function()
             for _, e in ipairs(list) do if e.name == dd.Get() then M.go(e.pos + Vector3.new(0, 5, 0)); break end end
         end)
         g[#g + 1] = btn.Parent
     end
 
-    goList("Sea1", "เกาะ", "Island", "บินไปยังเกาะ", M.islands)
-    goList("Sea1", "บอส", "Boss", "บินไปยังบอส", M.bosses)
-    goList("Sea2", "เกาะ", "Island 2", "บินไปยังเกาะ", M.islands2)
-    goList("Sea2", "บอส", "Boss 2", "บินไปยังบอส", M.bosses2)
-    goList("Sea3", "เกาะ", "Island 3", "บินไปยังเกาะ", M.islands3)
-    goList("Sea3", "บอส", "Boss 3", "บินไปยังบอส", M.bosses3)
+    goList("Sea1", "Đảo", "Island", "Bay tới đảo", M.islands)
+    goList("Sea1", "Boss", "Boss", "Bay tới Boss", M.bosses)
+    goList("Sea2", "Đảo", "Island 2", "Bay tới đảo", M.islands2)
+    goList("Sea2", "Boss", "Boss 2", "Bay tới Boss", M.bosses2)
+    goList("Sea3", "Đảo", "Island 3", "Bay tới đảo", M.islands3)
+    goList("Sea3", "Boss", "Boss 3", "Bay tới Boss", M.bosses3)
 
     UI.onSea(function(sea)
         for s, g in pairs(groups) do
@@ -1516,31 +1516,31 @@ function M.init(Core, UI)
         end
     end)
 
-    UI.section(page, "จุดบันทึก")
-    local function addBtn(w) UI.button(page, "ไป: " .. w.name, "จุดบันทึกที่บันทึกไว้", function() M.go(w.pos) end) end
+    UI.section(page, "Điểm lưu")
+    local function addBtn(w) UI.button(page, "Đi: " .. w.name, "Điểm lưu đã lưu", function() M.go(w.pos) end) end
     for _, w in ipairs(M.waypoints) do addBtn(w) end
-    local nameBox = UI.textbox(page, "ชื่อจุดบันทึกใหม่...")
-    UI.button(page, "บันทึกตำแหน่งปัจจุบัน", "บันทึกตำแหน่งเป็นจุดบันทึก", function()
+    local nameBox = UI.textbox(page, "Tên điểm lưu mới...")
+    UI.button(page, "Lưu vị trí hiện tại", "Lưu vị trí làm điểm lưu", function()
         local hrp = M.hrp()
-        if not hrp then UI.notify("ไม่พบตัวละคร"); return end
+        if not hrp then UI.notify("Không tìm thấy nhân vật"); return end
         local name = (nameBox.Text ~= "" and nameBox.Text) or ("WP " .. (#M.waypoints + 1))
         local w = { name = name, pos = hrp.Position }
         M.waypoints[#M.waypoints + 1] = w
         addBtn(w); nameBox.Text = ""
-        UI.notify("บันทึกแล้ว: " .. name)
+        UI.notify("Đã lưu: " .. name)
     end)
 
     local seaPage = UI.page("Sea")
     if seaPage then
-        UI.section(seaPage, "ทะเลที่สอง")
-        M._seaToggle = UI.toggle(seaPage, "ไปทะเลที่สองอัตโนมัติ",
+        UI.section(seaPage, "Biển 2")
+        M._seaToggle = UI.toggle(seaPage, "Tự động tới Biển 2",
             "Fly to the Experienced Captain and sail to Sea 2 (requires Lv 700)", false,
             function(s) M.setAutoSecondSea(s) end)
-        UI.button(seaPage, "ไปหา Experienced Captain", "บินไปหา NPC เดินทางไป Sea 2", function()
+        UI.button(seaPage, "Tới tìm Experienced Captain", "Bay tới NPC Di chuyển tới Sea 2", function()
             M.go(M.secondSea.captain + Vector3.new(0, 4, 0))
         end)
-        UI.section(seaPage, "ทะเลที่สาม")
-        M._sea3Toggle = UI.toggle(seaPage, "ไปทะเลที่สามอัตโนมัติ",
+        UI.section(seaPage, "Biển 3")
+        M._sea3Toggle = UI.toggle(seaPage, "Tự động tới Biển 3",
             "Sail from Sea 2 to Sea 3 via Mr. Captain (requires Lv 1500)", false,
             function(s) M.setAutoThirdSea(s) end)
     end
@@ -1792,7 +1792,7 @@ function M.aimWeaponAllowed()
 end
 
 local function playerOptions()
-    local out = { "อัตโนมัติ" }
+    local out = { "Tự động" }
     for _, p in ipairs(Players:GetPlayers()) do
         if p ~= LP then out[#out + 1] = p.Name end
     end
@@ -2068,75 +2068,75 @@ function M.init(Core, UI)
     end))
 
     local page = UI.page("PVP")
-    UI.toggle(page, "โจมตีผู้เล่นอัตโนมัติ", "โจมตีผู้เล่นที่อยู่ใกล้", false, function(s) M.setPlayerAuto(s) end)
-    UI.slider(page, "ระยะค้นหาผู้เล่น", "รัศมีตรวจจับผู้เล่น", 10, 200, M.config.playerRange, function(v) M.config.playerRange = v end)
-    UI.toggle(page, "โจมตีเร็ว", "ลดเวลาหน่วงระหว่างการโจมตี", M.config.fast, function(s) M.config.fast = s end)
-    UI.toggle(page, "โจมตีผู้เล่นระหว่างฟาร์ม", "โจมตีผู้เล่นใกล้ตัวขณะฟาร์ม", M.config.targetPlayers, function(s) M.config.targetPlayers = s end)
+    UI.toggle(page, "Tự động tấn công người chơi", "Tấn công người chơi ở gần", false, function(s) M.setPlayerAuto(s) end)
+    UI.slider(page, "Tầm tìm người chơi", "Bán kính phát hiện người chơi", 10, 200, M.config.playerRange, function(v) M.config.playerRange = v end)
+    UI.toggle(page, "Đánh nhanh", "Giảm thời gian trễ giữa các đòn đánh", M.config.fast, function(s) M.config.fast = s end)
+    UI.toggle(page, "Tấn công người chơi khi farm", "Tấn công người chơi gần khi farm", M.config.targetPlayers, function(s) M.config.targetPlayers = s end)
 
-    UI.section(page, "ออร่าโจมตี")
-    UI.toggle(page, "ออร่าโจมตี", "โจมตีทุกเป้าหมายในระยะ (ม็อบและผู้เล่น)", false, function(s) M.setAura(s) end)
-    UI.slider(page, "ระยะออร่า", "รัศมีโจมตี", 10, 200, M.config.auraRange, function(v) M.config.auraRange = v end)
-    UI.toggle(page, "ตรวจแนวสายตา", "โจมตีเฉพาะเป้าหมายที่มองเห็น", M.config.losCheck, function(s) M.config.losCheck = s end)
+    UI.section(page, "Hào quang đánh")
+    UI.toggle(page, "Hào quang đánh", "Tấn công mọi mục tiêu trong tầm (Mob và người chơi)", false, function(s) M.setAura(s) end)
+    UI.slider(page, "Tầm hào quang", "Bán kính đánh", 10, 200, M.config.auraRange, function(v) M.config.auraRange = v end)
+    UI.toggle(page, "Kiểm tra đường ngắm", "Chỉ tấn công mục tiêu nhìn thấy", M.config.losCheck, function(s) M.config.losCheck = s end)
 
-    UI.section(page, "ระบบเล็งเป้าอัตโนมัติ")
-    UI.toggle(page, "เล็งเป้าอัตโนมัติ", "เปิดแล้วล็อกเป้าเองทันที ไม่ต้องหันกล้องไปก่อน", false, function(s)
+    UI.section(page, "Hệ thống tự động ngắm")
+    UI.toggle(page, "Tự động ngắm", "Đã bật, tự động khóa mục tiêu ngay Không cần xoay camera trước", false, function(s)
         M.config.aim = s
         if not s then M._aimLockedTarget = nil end
     end)
-    UI.dropdown(page, "เลือกผู้เล่น", "เลือกผู้เล่นที่ต้องการล็อก หรือใช้อัตโนมัติ", playerOptions(), function(s)
-        if s == "อัตโนมัติ" then
+    UI.dropdown(page, "Chọn người chơi", "Chọn người chơi muốn khóa Hoặc dùng tự động", playerOptions(), function(s)
+        if s == "Tự động" then
             M.config.aimMode, M.config.selectedPlayer = "Auto", ""
         else
             M.config.aimMode, M.config.selectedPlayer = "Selected", s
             M._aimLockedTarget = nil
         end
     end)
-    UI.toggle(page, "ล็อกเป้าหมายค้าง", "ไม่เปลี่ยนเป้าหมายจนกว่าเป้าหมายจะตายหรือออกนอกระยะ", M.config.stickyAim, function(s)
+    UI.toggle(page, "Khóa mục tiêu cố định", "Không đổi mục tiêu cho đến khi mục tiêu chết hoặc ra khỏi tầm", M.config.stickyAim, function(s)
         M.config.stickyAim = s
         if not s then M._aimLockedTarget = nil end
     end)
-    UI.dropdown(page, "เป้าหมายที่เล็ง", "เลือกสิ่งที่กล้องจะติดตาม", { "ผู้เล่น", "ม็อบ", "ใกล้สุด" }, function(s)
-        M.config.aimTarget = ({ ["ผู้เล่น"] = "Players", ["ม็อบ"] = "Mobs", ["ใกล้สุด"] = "Nearest" })[s] or "Players"
+    UI.dropdown(page, "Mục tiêu đang ngắm", "Chọn thứ camera theo dõi", { "Người chơi", "Mob", "Gần nhất" }, function(s)
+        M.config.aimTarget = ({ ["Người chơi"] = "Players", ["Mob"] = "Mobs", ["Gần nhất"] = "Nearest" })[s] or "Players"
     end)
-    UI.slider(page, "ระยะเล็ง", "ระยะไกลสุดของเป้าหมาย", 25, 500, M.config.aimRange, function(v) M.config.aimRange = v end)
-    UI.slider(page, "ความนุ่มนวล", "ค่ายิ่งต่ำ กล้องยิ่งหมุนช้า", 3, 100, math.floor(M.config.aimSmooth * 100), function(v) M.config.aimSmooth = v / 100 end)
-    UI.section(page, "ประเภทอาวุธที่ให้ Aimbot ล็อก")
-    UI.toggle(page, "ล็อกตอนใช้หมัด", "ให้ Aimbot ทำงานเมื่อใช้หมัด", M.config.aimWeapons.Melee, function(s) M.config.aimWeapons.Melee = s end)
-    UI.toggle(page, "ล็อกตอนใช้ปืน", "ให้ Aimbot ทำงานเมื่อใช้ปืน", M.config.aimWeapons.Gun, function(s) M.config.aimWeapons.Gun = s end)
-    UI.toggle(page, "ล็อกตอนใช้ดาบ", "ให้ Aimbot ทำงานเมื่อใช้ดาบ", M.config.aimWeapons.Sword, function(s) M.config.aimWeapons.Sword = s end)
-    UI.toggle(page, "ล็อกตอนใช้ผลไม้", "ให้ Aimbot ทำงานเมื่อใช้ผลไม้", M.config.aimWeapons.Fruit, function(s) M.config.aimWeapons.Fruit = s end)
+    UI.slider(page, "Tầm ngắm", "Tầm xa tối đa của mục tiêu", 25, 500, M.config.aimRange, function(v) M.config.aimRange = v end)
+    UI.slider(page, "Độ mượt", "Giá trị càng thấp Camera quay càng chậm", 3, 100, math.floor(M.config.aimSmooth * 100), function(v) M.config.aimSmooth = v / 100 end)
+    UI.section(page, "Loại vũ khí cung cấp Aimbot Khóa")
+    UI.toggle(page, "Khóa khi dùng nắm đấm", "cho Aimbot Hoạt động khi dùng nắm đấm", M.config.aimWeapons.Melee, function(s) M.config.aimWeapons.Melee = s end)
+    UI.toggle(page, "Khóa khi dùng súng", "cho Aimbot Hoạt động khi dùng súng", M.config.aimWeapons.Gun, function(s) M.config.aimWeapons.Gun = s end)
+    UI.toggle(page, "Khóa khi dùng kiếm", "cho Aimbot Hoạt động khi dùng kiếm", M.config.aimWeapons.Sword, function(s) M.config.aimWeapons.Sword = s end)
+    UI.toggle(page, "Khóa khi dùng trái", "cho Aimbot Hoạt động khi dùng trái", M.config.aimWeapons.Fruit, function(s) M.config.aimWeapons.Fruit = s end)
 
-    UI.section(page, "ใช้สกิลอัตโนมัติ")
-    UI.toggle(page, "ใช้สกิลอัตโนมัติ", "กดปุ่มสกิลให้อัตโนมัติ", false, function(s) M.setAutoClick(s) end)
+    UI.section(page, "Tự động dùng kỹ năng")
+    UI.toggle(page, "Tự động dùng kỹ năng", "Tự động nhấn nút kỹ năng", false, function(s) M.setAutoClick(s) end)
     for _, k in ipairs({ "Z", "X", "C", "V", "F" }) do
-        UI.toggle(page, "ใช้ปุ่ม " .. k, "รวมปุ่ม " .. k .. " ในการกดวน", M.config.keys[k], function(s) M.config.keys[k] = s end)
+        UI.toggle(page, "Dùng nút " .. k, "Gộp nút " .. k .. " Trong lúc nhấn lặp", M.config.keys[k], function(s) M.config.keys[k] = s end)
     end
-    UI.slider(page, "ช่วงห่างการใช้สกิล (มิลลิวินาที)", "เวลาหน่วงระหว่างการกดแต่ละชุด", 100, 1000, math.floor(M.config.clickInterval * 1000), function(v) M.config.clickInterval = v / 1000 end)
+    UI.slider(page, "Khoảng cách dùng kỹ năng (Mili giây)", "Thời gian trễ giữa mỗi lần nhấn", 100, 1000, math.floor(M.config.clickInterval * 1000), function(v) M.config.clickInterval = v / 1000 end)
 
-    UI.section(page, "ผู้เล่น")
-    UI.toggle(page, "ติดตามผู้เล่นใกล้สุด", "วาร์ปไปด้านหลังผู้เล่นที่ใกล้ที่สุด", false, function(s) M.setFollow(s) end)
-    UI.toggle(page, "1v1 (โจมตีเป้าหมาย)", "โจมตีผู้เล่นที่กำลังติดตาม", false, function(s) M.config.attack1v1 = s end)
-    UI.toggle(page, "ดูผู้เล่นใกล้สุด", "เปลี่ยนกล้องไปยังผู้เล่นที่ใกล้ที่สุด", false, function(s) M.config.spectate = s end)
-    UI.button(page, "ดูรหัสการโจมตี", "hitId จากการโจมตีจริงครั้งล่าสุด", function()
-        UI.notify(M.lastHitId and ("รหัสการโจมตี: " .. tostring(M.lastHitId)) or "ยังไม่มีรหัส ลองโจมตีจริงก่อน")
+    UI.section(page, "Người chơi")
+    UI.toggle(page, "Theo dõi người chơi gần nhất", "Dịch chuyển ra sau người chơi gần nhất", false, function(s) M.setFollow(s) end)
+    UI.toggle(page, "1v1 (Tấn công mục tiêu)", "Tấn công người chơi đang theo dõi", false, function(s) M.config.attack1v1 = s end)
+    UI.toggle(page, "Xem người chơi gần nhất", "Đổi camera tới người chơi gần nhất", false, function(s) M.config.spectate = s end)
+    UI.button(page, "Xem mã đòn đánh", "hitId Từ đòn đánh thực tế gần nhất", function()
+        UI.notify(M.lastHitId and ("Mã đòn đánh: " .. tostring(M.lastHitId)) or "Chưa có mã Thử đánh thật trước")
     end)
 
-    UI.section(page, "ล่าค่าหัวอัตโนมัติ V4")
-    UI.toggle(page, "ล่าค่าหัวอัตโนมัติ", "ตามล่าผู้เล่น วาร์ปไปโจมตี และมีระบบป้องกัน", false, function(s) M.setBounty(s) end)
-    UI.dropdown(page, "ทีมเป้าหมาย", "เลือกทีมที่จะล่า", { "ทั้งสองทีม", "โจรสลัด", "ทหารเรือ" }, function(s)
-        M.bounty.team = ({ ["ทั้งสองทีม"] = "Both", ["โจรสลัด"] = "Pirates", ["ทหารเรือ"] = "Marines" })[s] or "Both"
+    UI.section(page, "Tự động săn tiền thưởng V4")
+    UI.toggle(page, "Tự động săn tiền thưởng", "Truy sát người chơi Dịch chuyển tới đánh và có hệ thống phòng thủ", false, function(s) M.setBounty(s) end)
+    UI.dropdown(page, "Đội mục tiêu", "Chọn đội để săn", { "Cả hai đội", "Hải tặc", "Hải quân" }, function(s)
+        M.bounty.team = ({ ["Cả hai đội"] = "Both", ["Hải tặc"] = "Pirates", ["Hải quân"] = "Marines" })[s] or "Both"
     end)
-    UI.dropdown(page, "วิธีเลือกเป้าหมาย", "วิธีจัดลำดับเป้าหมาย", { "ใกล้สุด", "พลังชีวิตต่ำสุด" }, function(s)
-        M.bounty.method = ({ ["ใกล้สุด"] = "Nearest", ["พลังชีวิตต่ำสุด"] = "Lowest HP" })[s] or "Nearest"
+    UI.dropdown(page, "Cách chọn mục tiêu", "Cách sắp xếp mục tiêu", { "Gần nhất", "HP tối thiểu" }, function(s)
+        M.bounty.method = ({ ["Gần nhất"] = "Nearest", ["HP tối thiểu"] = "Lowest HP" })[s] or "Nearest"
     end)
-    UI.toggle(page, "ไม่โจมตีเพื่อน", "ข้ามเพื่อน Roblox ของคุณ", M.bounty.noFriends, function(s) M.bounty.noFriends = s end)
-    UI.toggle(page, "ไม่โจมตีคนถือถ้วย", "ข้ามผู้เล่นที่ถือ Cup ซึ่งอยู่ในสถานะพักรบ", M.bounty.noCup, function(s) M.bounty.noCup = s end)
-    UI.toggle(page, "ต้านสถานะมึน", "แก้ PlatformStand และ attribute มึน", false, function(s) M.setNoStun(s) end)
-    UI.toggle(page, "หลบ Ken", "พยายามโจมตีจากด้านหลังหรือด้านบน", M.bounty.invisKen, function(s) M.bounty.invisKen = s end)
-    UI.toggle(page, "แชตหลังสังหาร", "ส่งข้อความเมื่อเป้าหมายตาย", M.bounty.chatKill, function(s) M.bounty.chatKill = s end)
-    UI.textbox(page, "ข้อความหลังสังหาร (ค่าเริ่มต้น: gg)", function(t) M.bounty.chatMsg = (t ~= "" and t) or "gg" end)
-    UI.slider(page, "จุดถอยเมื่อ HP ต่ำ (%)", "ถอยเมื่อพลังชีวิตต่ำกว่าค่านี้", 0, 100, M.bounty.safePct, function(v) M.bounty.safePct = v end)
-    UI.slider(page, "เวลาสูงสุดต่อเป้าหมาย (วินาที)", "เปลี่ยนเป้าหมายเมื่อครบเวลานี้", 5, 60, M.bounty.maxTime, function(v) M.bounty.maxTime = v end)
+    UI.toggle(page, "Không tấn công bạn bè", "Bỏ qua bạn bè Roblox Của bạn", M.bounty.noFriends, function(s) M.bounty.noFriends = s end)
+    UI.toggle(page, "Không tấn công người cầm cúp", "Bỏ qua người chơi đang cầm Cup Đang ở trạng thái nghỉ chiến đấu", M.bounty.noCup, function(s) M.bounty.noCup = s end)
+    UI.toggle(page, "Chống choáng", "Sửa PlatformStand và attribute Choáng", false, function(s) M.setNoStun(s) end)
+    UI.toggle(page, "Né Ken", "Cố gắng đánh từ sau hoặc trên cao", M.bounty.invisKen, function(s) M.bounty.invisKen = s end)
+    UI.toggle(page, "Chat sau khi hạ gục", "Gửi tin nhắn khi mục tiêu chết", M.bounty.chatKill, function(s) M.bounty.chatKill = s end)
+    UI.textbox(page, "Tin nhắn sau khi hạ gục (Giá trị mặc định: gg)", function(t) M.bounty.chatMsg = (t ~= "" and t) or "gg" end)
+    UI.slider(page, "Điểm rút lui khi HP Thấp (%)", "Rút lui khi HP dưới giá trị này", 0, 100, M.bounty.safePct, function(v) M.bounty.safePct = v end)
+    UI.slider(page, "Thời gian tối đa mỗi mục tiêu (Giây)", "Đổi mục tiêu khi hết thời gian này", 5, 60, M.bounty.maxTime, function(v) M.bounty.maxTime = v end)
 
     Core.register("combat", M)
     return M
@@ -2169,97 +2169,97 @@ M._decollided = setmetatable({}, { __mode = "k" })
 M.stats = { "Melee", "Defense", "Sword", "Gun", "Blox Fruit" }
 
 M.sea1 = {
-    { id = "Banditเควสต์1",  tier = 1, level = 1,   mob = "Bandit",              label = "Bandit (Lv 1)" },
-    { id = "Jungleเควสต์",   tier = 1, level = 10,  mob = "Monkey",              label = "Monkey (Lv 10)" },
-    { id = "Jungleเควสต์",   tier = 2, level = 15,  mob = "Gorilla",             label = "Gorilla (Lv 15)" },
-    { id = "Buggyเควสต์1",   tier = 1, level = 30,  mob = "Pirate",              label = "Pirate (Lv 30)" },
-    { id = "Buggyเควสต์1",   tier = 2, level = 40,  mob = "Brute",               label = "Brute (Lv 40)" },
-    { id = "Desertเควสต์",   tier = 1, level = 60,  mob = "Desert Bandit",       label = "Desert Bandit (Lv 60)" },
-    { id = "Desertเควสต์",   tier = 2, level = 75,  mob = "Desert Officer",      label = "Desert Officer (Lv 75)" },
-    { id = "Snowเควสต์",     tier = 1, level = 90,  mob = "Snow Bandit",         label = "Snow Bandit (Lv 90)" },
-    { id = "Snowเควสต์",     tier = 2, level = 100, mob = "Snowman",             label = "Snowman (Lv 100)" },
-    { id = "Marineเควสต์2",  tier = 1, level = 120, mob = "Chief Petty Officer", label = "Chief Petty Officer (Lv 120)" },
-    { id = "Marineเควสต์2",  tier = 2, level = 130, mob = "Vice Admiral",        label = "Vice Admiral (Lv 130)" },
-    { id = "Skyเควสต์",      tier = 1, level = 150, mob = "Sky Bandit",          label = "Sky Bandit (Lv 150)" },
-    { id = "Skyเควสต์",      tier = 2, level = 175, mob = "Dark Master",         label = "Dark Master (Lv 175)" },
-    { id = "Prisonerเควสต์", tier = 1, level = 190, mob = "Prisoner",            label = "Prisoner (Lv 190)" },
-    { id = "Prisonerเควสต์", tier = 2, level = 210, mob = "Dangerous Prisoner",  label = "Dangerous Prisoner (Lv 210)" },
-    { id = "Colosseumเควสต์",tier = 1, level = 250, mob = "Toga Warrior",        label = "Toga Warrior (Lv 250)" },
-    { id = "Colosseumเควสต์",tier = 2, level = 275, mob = "Gladiator",           label = "Gladiator (Lv 275)" },
-    { id = "Magmaเควสต์",    tier = 1, level = 300, mob = "Military Soldier",    label = "Military Soldier (Lv 300)" },
-    { id = "Magmaเควสต์",    tier = 2, level = 325, mob = "Military Spy",        label = "Military Spy (Lv 325)" },
-    { id = "Fishmanเควสต์",  tier = 1, level = 375, mob = "Fishman Warrior",     label = "Fishman Warrior (Lv 375)" },
-    { id = "Fishmanเควสต์",  tier = 2, level = 400, mob = "Fishman Commando",    label = "Fishman Commando (Lv 400)" },
-    { id = "SkyExp1เควสต์",  tier = 1, level = 450, mob = "God's Guard",         label = "God's Guard (Lv 450)" },
-    { id = "SkyExp1เควสต์",  tier = 2, level = 475, mob = "Shanda",             label = "Shanda (Lv 475)" },
-    { id = "SkyExp2เควสต์",  tier = 1, level = 525, mob = "Royal Squad",        label = "Royal Squad (Lv 525)" },
-    { id = "SkyExp2เควสต์",  tier = 2, level = 550, mob = "Royal Soldier",      label = "Royal Soldier (Lv 550)" },
-    { id = "Fountainเควสต์", tier = 1, level = 625, mob = "Galley Pirate",      label = "Galley Pirate (Lv 625)" },
-    { id = "Fountainเควสต์", tier = 2, level = 650, mob = "Galley Captain",     label = "Galley Captain (Lv 650)" },
+    { id = "BanditNhiệm vụ1",  tier = 1, level = 1,   mob = "Bandit",              label = "Bandit (Lv 1)" },
+    { id = "JungleNhiệm vụ",   tier = 1, level = 10,  mob = "Monkey",              label = "Monkey (Lv 10)" },
+    { id = "JungleNhiệm vụ",   tier = 2, level = 15,  mob = "Gorilla",             label = "Gorilla (Lv 15)" },
+    { id = "BuggyNhiệm vụ1",   tier = 1, level = 30,  mob = "Pirate",              label = "Pirate (Lv 30)" },
+    { id = "BuggyNhiệm vụ1",   tier = 2, level = 40,  mob = "Brute",               label = "Brute (Lv 40)" },
+    { id = "DesertNhiệm vụ",   tier = 1, level = 60,  mob = "Desert Bandit",       label = "Desert Bandit (Lv 60)" },
+    { id = "DesertNhiệm vụ",   tier = 2, level = 75,  mob = "Desert Officer",      label = "Desert Officer (Lv 75)" },
+    { id = "SnowNhiệm vụ",     tier = 1, level = 90,  mob = "Snow Bandit",         label = "Snow Bandit (Lv 90)" },
+    { id = "SnowNhiệm vụ",     tier = 2, level = 100, mob = "Snowman",             label = "Snowman (Lv 100)" },
+    { id = "MarineNhiệm vụ2",  tier = 1, level = 120, mob = "Chief Petty Officer", label = "Chief Petty Officer (Lv 120)" },
+    { id = "MarineNhiệm vụ2",  tier = 2, level = 130, mob = "Vice Admiral",        label = "Vice Admiral (Lv 130)" },
+    { id = "SkyNhiệm vụ",      tier = 1, level = 150, mob = "Sky Bandit",          label = "Sky Bandit (Lv 150)" },
+    { id = "SkyNhiệm vụ",      tier = 2, level = 175, mob = "Dark Master",         label = "Dark Master (Lv 175)" },
+    { id = "PrisonerNhiệm vụ", tier = 1, level = 190, mob = "Prisoner",            label = "Prisoner (Lv 190)" },
+    { id = "PrisonerNhiệm vụ", tier = 2, level = 210, mob = "Dangerous Prisoner",  label = "Dangerous Prisoner (Lv 210)" },
+    { id = "ColosseumNhiệm vụ",tier = 1, level = 250, mob = "Toga Warrior",        label = "Toga Warrior (Lv 250)" },
+    { id = "ColosseumNhiệm vụ",tier = 2, level = 275, mob = "Gladiator",           label = "Gladiator (Lv 275)" },
+    { id = "MagmaNhiệm vụ",    tier = 1, level = 300, mob = "Military Soldier",    label = "Military Soldier (Lv 300)" },
+    { id = "MagmaNhiệm vụ",    tier = 2, level = 325, mob = "Military Spy",        label = "Military Spy (Lv 325)" },
+    { id = "FishmanNhiệm vụ",  tier = 1, level = 375, mob = "Fishman Warrior",     label = "Fishman Warrior (Lv 375)" },
+    { id = "FishmanNhiệm vụ",  tier = 2, level = 400, mob = "Fishman Commando",    label = "Fishman Commando (Lv 400)" },
+    { id = "SkyExp1Nhiệm vụ",  tier = 1, level = 450, mob = "God's Guard",         label = "God's Guard (Lv 450)" },
+    { id = "SkyExp1Nhiệm vụ",  tier = 2, level = 475, mob = "Shanda",             label = "Shanda (Lv 475)" },
+    { id = "SkyExp2Nhiệm vụ",  tier = 1, level = 525, mob = "Royal Squad",        label = "Royal Squad (Lv 525)" },
+    { id = "SkyExp2Nhiệm vụ",  tier = 2, level = 550, mob = "Royal Soldier",      label = "Royal Soldier (Lv 550)" },
+    { id = "FountainNhiệm vụ", tier = 1, level = 625, mob = "Galley Pirate",      label = "Galley Pirate (Lv 625)" },
+    { id = "FountainNhiệm vụ", tier = 2, level = 650, mob = "Galley Captain",     label = "Galley Captain (Lv 650)" },
 }
 M.sea2 = {
-    { id = "Area1เควสต์",       tier = 1, level = 700,  mob = "Raider",             label = "Raider (Lv 700)" },
-    { id = "Area1เควสต์",       tier = 2, level = 725,  mob = "Mercenary",          label = "Mercenary (Lv 725)" },
-    { id = "Area2เควสต์",       tier = 1, level = 775,  mob = "Swan Pirate",        label = "Swan Pirate (Lv 775)" },
-    { id = "Area2เควสต์",       tier = 2, level = 800,  mob = "Factory Staff",      label = "Factory Staff (Lv 800)" },
-    { id = "Marineเควสต์3",     tier = 1, level = 875,  mob = "Marine Lieutenant",  label = "Marine Lieutenant (Lv 875)" },
-    { id = "Marineเควสต์3",     tier = 2, level = 900,  mob = "Marine Captain",     label = "Marine Captain (Lv 900)" },
-    { id = "Zombieเควสต์",      tier = 1, level = 950,  mob = "Zombie",             label = "Zombie (Lv 950)" },
-    { id = "Zombieเควสต์",      tier = 2, level = 975,  mob = "Vampire",            label = "Vampire (Lv 975)" },
-    { id = "SnowMountainเควสต์",tier = 1, level = 1000, mob = "Snow Trooper",       label = "Snow Trooper (Lv 1000)" },
-    { id = "SnowMountainเควสต์",tier = 2, level = 1050, mob = "Winter Warrior",     label = "Winter Warrior (Lv 1050)" },
-    { id = "IceSideเควสต์",     tier = 1, level = 1100, mob = "Lab Subordinate",    label = "Lab Subordinate (Lv 1100)" },
-    { id = "IceSideเควสต์",     tier = 2, level = 1125, mob = "Horned Warrior",     label = "Horned Warrior (Lv 1125)" },
-    { id = "FireSideเควสต์",    tier = 1, level = 1175, mob = "Magma Ninja",        label = "Magma Ninja (Lv 1175)" },
-    { id = "FireSideเควสต์",    tier = 2, level = 1200, mob = "Lava Pirate",        label = "Lava Pirate (Lv 1200)" },
-    { id = "Shipเควสต์1",       tier = 1, level = 1250, mob = "Ship Deckhand",      label = "Ship Deckhand (Lv 1250)" },
-    { id = "Shipเควสต์1",       tier = 2, level = 1275, mob = "Ship Engineer",      label = "Ship Engineer (Lv 1275)" },
-    { id = "Shipเควสต์2",       tier = 1, level = 1300, mob = "Ship Steward",       label = "Ship Steward (Lv 1300)" },
-    { id = "Shipเควสต์2",       tier = 2, level = 1325, mob = "Ship Officer",       label = "Ship Officer (Lv 1325)" },
-    { id = "Frostเควสต์",       tier = 1, level = 1350, mob = "Arctic Warrior",     label = "Arctic Warrior (Lv 1350)" },
-    { id = "Frostเควสต์",       tier = 2, level = 1375, mob = "Snow Lurker",        label = "Snow Lurker (Lv 1375)" },
-    { id = "Forgottenเควสต์",   tier = 1, level = 1425, mob = "Sea Soldier",        label = "Sea Soldier (Lv 1425)" },
-    { id = "Forgottenเควสต์",   tier = 2, level = 1450, mob = "Water Fighter",      label = "Water Fighter (Lv 1450)" },
-    { id = "Bartiloเควสต์",     tier = 1, level = 775,  mob = "Swan Pirate",        kills = 50, label = "Bartilo เควสต์ (50 Swan Pirates)" },
+    { id = "Area1Nhiệm vụ",       tier = 1, level = 700,  mob = "Raider",             label = "Raider (Lv 700)" },
+    { id = "Area1Nhiệm vụ",       tier = 2, level = 725,  mob = "Mercenary",          label = "Mercenary (Lv 725)" },
+    { id = "Area2Nhiệm vụ",       tier = 1, level = 775,  mob = "Swan Pirate",        label = "Swan Pirate (Lv 775)" },
+    { id = "Area2Nhiệm vụ",       tier = 2, level = 800,  mob = "Factory Staff",      label = "Factory Staff (Lv 800)" },
+    { id = "MarineNhiệm vụ3",     tier = 1, level = 875,  mob = "Marine Lieutenant",  label = "Marine Lieutenant (Lv 875)" },
+    { id = "MarineNhiệm vụ3",     tier = 2, level = 900,  mob = "Marine Captain",     label = "Marine Captain (Lv 900)" },
+    { id = "ZombieNhiệm vụ",      tier = 1, level = 950,  mob = "Zombie",             label = "Zombie (Lv 950)" },
+    { id = "ZombieNhiệm vụ",      tier = 2, level = 975,  mob = "Vampire",            label = "Vampire (Lv 975)" },
+    { id = "SnowMountainNhiệm vụ",tier = 1, level = 1000, mob = "Snow Trooper",       label = "Snow Trooper (Lv 1000)" },
+    { id = "SnowMountainNhiệm vụ",tier = 2, level = 1050, mob = "Winter Warrior",     label = "Winter Warrior (Lv 1050)" },
+    { id = "IceSideNhiệm vụ",     tier = 1, level = 1100, mob = "Lab Subordinate",    label = "Lab Subordinate (Lv 1100)" },
+    { id = "IceSideNhiệm vụ",     tier = 2, level = 1125, mob = "Horned Warrior",     label = "Horned Warrior (Lv 1125)" },
+    { id = "FireSideNhiệm vụ",    tier = 1, level = 1175, mob = "Magma Ninja",        label = "Magma Ninja (Lv 1175)" },
+    { id = "FireSideNhiệm vụ",    tier = 2, level = 1200, mob = "Lava Pirate",        label = "Lava Pirate (Lv 1200)" },
+    { id = "ShipNhiệm vụ1",       tier = 1, level = 1250, mob = "Ship Deckhand",      label = "Ship Deckhand (Lv 1250)" },
+    { id = "ShipNhiệm vụ1",       tier = 2, level = 1275, mob = "Ship Engineer",      label = "Ship Engineer (Lv 1275)" },
+    { id = "ShipNhiệm vụ2",       tier = 1, level = 1300, mob = "Ship Steward",       label = "Ship Steward (Lv 1300)" },
+    { id = "ShipNhiệm vụ2",       tier = 2, level = 1325, mob = "Ship Officer",       label = "Ship Officer (Lv 1325)" },
+    { id = "FrostNhiệm vụ",       tier = 1, level = 1350, mob = "Arctic Warrior",     label = "Arctic Warrior (Lv 1350)" },
+    { id = "FrostNhiệm vụ",       tier = 2, level = 1375, mob = "Snow Lurker",        label = "Snow Lurker (Lv 1375)" },
+    { id = "ForgottenNhiệm vụ",   tier = 1, level = 1425, mob = "Sea Soldier",        label = "Sea Soldier (Lv 1425)" },
+    { id = "ForgottenNhiệm vụ",   tier = 2, level = 1450, mob = "Water Fighter",      label = "Water Fighter (Lv 1450)" },
+    { id = "BartiloNhiệm vụ",     tier = 1, level = 775,  mob = "Swan Pirate",        kills = 50, label = "Bartilo Nhiệm vụ (50 Swan Pirates)" },
 }
 M.sea3 = {
-    { id = "PiratePortเควสต์",    tier = 1, level = 1500, mob = "Pirate Millionaire",    label = "Pirate Millionaire (Lv 1500)" },
-    { id = "PiratePortเควสต์",    tier = 2, level = 1525, mob = "Pistol Billionaire",    label = "Pistol Billionaire (Lv 1525)" },
-    { id = "DragonCrewเควสต์",    tier = 1, level = 1575, mob = "Dragon Crew Warrior",   label = "Dragon Crew Warrior (Lv 1575)" },
-    { id = "VenomCrewเควสต์",     tier = 4, level = 1700, mob = "Marine Commodore",      label = "Marine Commodore (Lv 1700)" },
-    { id = "VenomCrewเควสต์",     tier = 5, level = 1725, mob = "Marine Rear Admiral",   label = "Marine Rear Admiral (Lv 1725)" },
-    { id = "VenomCrewเควสต์",     tier = 7, level = 1775, mob = "Fishman Raider",        label = "Fishman Raider (Lv 1775)" },
-    { id = "VenomCrewเควสต์",     tier = 8, level = 1800, mob = "Fishman Captain",       label = "Fishman Captain (Lv 1800)" },
-    { id = "VenomCrewเควสต์",     tier = 9, level = 1825, mob = "Forest Pirate",         label = "Forest Pirate (Lv 1825)" },
-    { id = "VenomCrewเควสต์",     tier = 10, level = 1850, mob = "Mythological Pirate",  label = "Mythological Pirate (Lv 1850)" },
-    { id = "VenomCrewเควสต์",     tier = 12, level = 1900, mob = "Jungle Pirate",        label = "Jungle Pirate (Lv 1900)" },
-    { id = "VenomCrewเควสต์",     tier = 13, level = 1925, mob = "Musketeer Pirate",     label = "Musketeer Pirate (Lv 1925)" },
-    { id = "Hauntedเควสต์1",      tier = 1, level = 1975, mob = "Reborn Skeleton",       label = "Reborn Skeleton (Lv 1975)" },
-    { id = "Hauntedเควสต์1",      tier = 2, level = 2000, mob = "Living Zombie",         label = "Living Zombie (Lv 2000)" },
-    { id = "Hauntedเควสต์2",      tier = 2, level = 2050, mob = "Posessed Mummy",        label = "Posessed Mummy (Lv 2050)" },
-    { id = "NutsIslandเควสต์",    tier = 1, level = 2075, mob = "Peanut Scout",          label = "Peanut Scout (Lv 2075)" },
-    { id = "NutsIslandเควสต์",    tier = 2, level = 2100, mob = "Peanut President",      label = "Peanut President (Lv 2100)" },
-    { id = "IceCreamIslandเควสต์",tier = 1, level = 2125, mob = "Ice Cream Chef",        label = "Ice Cream Chef (Lv 2125)" },
-    { id = "IceCreamIslandเควสต์",tier = 2, level = 2150, mob = "Ice Cream Commander",   label = "Ice Cream Commander (Lv 2150)" },
-    { id = "Cakeเควสต์2",         tier = 1, level = 2250, mob = "Baking Staff",          label = "Baking Staff (Lv 2250)" },
-    { id = "Cakeเควสต์2",         tier = 2, level = 2275, mob = "Head Baker",            label = "Head Baker (Lv 2275)" },
-    { id = "Chocเควสต์1",         tier = 1, level = 2300, mob = "Cocoa Warrior",         label = "Cocoa Warrior (Lv 2300)" },
-    { id = "Chocเควสต์1",         tier = 2, level = 2325, mob = "Chocolate Bar Battler", label = "Chocolate Bar Battler (Lv 2325)" },
-    { id = "Chocเควสต์2",         tier = 1, level = 2350, mob = "Sweet Thief",           label = "Sweet Thief (Lv 2350)" },
-    { id = "Chocเควสต์2",         tier = 2, level = 2375, mob = "Candy Rebel",           label = "Candy Rebel (Lv 2375)" },
-    { id = "Candyเควสต์1",        tier = 1, level = 2400, mob = "Candy Pirate",          label = "Candy Pirate (Lv 2400)" },
-    { id = "Candyเควสต์1",        tier = 2, level = 2425, mob = "Snow Demon",            label = "Snow Demon (Lv 2425)" },
-    { id = "Tikiเควสต์1",         tier = 1, level = 2450, mob = "Isle Outlaw",           label = "Isle Outlaw (Lv 2450)" },
-    { id = "Tikiเควสต์1",         tier = 2, level = 2475, mob = "Island Boy",            label = "Island Boy (Lv 2475)" },
-    { id = "Tikiเควสต์2",         tier = 1, level = 2500, mob = "Sun-kissed Warrior",    label = "Sun-kissed Warrior (Lv 2500)" },
-    { id = "Tikiเควสต์2",         tier = 2, level = 2525, mob = "Isle Champion",         label = "Isle Champion (Lv 2525)" },
-    { id = "Tikiเควสต์3",         tier = 1, level = 2550, mob = "Serpent Hunter",        label = "Serpent Hunter (Lv 2550)" },
-    { id = "Tikiเควสต์3",         tier = 2, level = 2575, mob = "Skull Slayer",          label = "Skull Slayer (Lv 2575)" },
-    { id = "Submergedเควสต์1",    tier = 1, level = 2600, mob = "Reef Bandit",           label = "Reef Bandit (Lv 2600)" },
-    { id = "Submergedเควสต์1",    tier = 2, level = 2625, mob = "Coral Pirate",          label = "Coral Pirate (Lv 2625)" },
-    { id = "Submergedเควสต์2",    tier = 1, level = 2650, mob = "Sea Chanter",           label = "Sea Chanter (Lv 2650)" },
-    { id = "Submergedเควสต์2",    tier = 2, level = 2675, mob = "Ocean Prophet",         label = "Ocean Prophet (Lv 2675)" },
-    { id = "Submergedเควสต์3",    tier = 2, level = 2700, mob = "Grand Devotee",         label = "Grand Devotee (Lv 2700)" },
+    { id = "PiratePortNhiệm vụ",    tier = 1, level = 1500, mob = "Pirate Millionaire",    label = "Pirate Millionaire (Lv 1500)" },
+    { id = "PiratePortNhiệm vụ",    tier = 2, level = 1525, mob = "Pistol Billionaire",    label = "Pistol Billionaire (Lv 1525)" },
+    { id = "DragonCrewNhiệm vụ",    tier = 1, level = 1575, mob = "Dragon Crew Warrior",   label = "Dragon Crew Warrior (Lv 1575)" },
+    { id = "VenomCrewNhiệm vụ",     tier = 4, level = 1700, mob = "Marine Commodore",      label = "Marine Commodore (Lv 1700)" },
+    { id = "VenomCrewNhiệm vụ",     tier = 5, level = 1725, mob = "Marine Rear Admiral",   label = "Marine Rear Admiral (Lv 1725)" },
+    { id = "VenomCrewNhiệm vụ",     tier = 7, level = 1775, mob = "Fishman Raider",        label = "Fishman Raider (Lv 1775)" },
+    { id = "VenomCrewNhiệm vụ",     tier = 8, level = 1800, mob = "Fishman Captain",       label = "Fishman Captain (Lv 1800)" },
+    { id = "VenomCrewNhiệm vụ",     tier = 9, level = 1825, mob = "Forest Pirate",         label = "Forest Pirate (Lv 1825)" },
+    { id = "VenomCrewNhiệm vụ",     tier = 10, level = 1850, mob = "Mythological Pirate",  label = "Mythological Pirate (Lv 1850)" },
+    { id = "VenomCrewNhiệm vụ",     tier = 12, level = 1900, mob = "Jungle Pirate",        label = "Jungle Pirate (Lv 1900)" },
+    { id = "VenomCrewNhiệm vụ",     tier = 13, level = 1925, mob = "Musketeer Pirate",     label = "Musketeer Pirate (Lv 1925)" },
+    { id = "HauntedNhiệm vụ1",      tier = 1, level = 1975, mob = "Reborn Skeleton",       label = "Reborn Skeleton (Lv 1975)" },
+    { id = "HauntedNhiệm vụ1",      tier = 2, level = 2000, mob = "Living Zombie",         label = "Living Zombie (Lv 2000)" },
+    { id = "HauntedNhiệm vụ2",      tier = 2, level = 2050, mob = "Posessed Mummy",        label = "Posessed Mummy (Lv 2050)" },
+    { id = "NutsIslandNhiệm vụ",    tier = 1, level = 2075, mob = "Peanut Scout",          label = "Peanut Scout (Lv 2075)" },
+    { id = "NutsIslandNhiệm vụ",    tier = 2, level = 2100, mob = "Peanut President",      label = "Peanut President (Lv 2100)" },
+    { id = "IceCreamIslandNhiệm vụ",tier = 1, level = 2125, mob = "Ice Cream Chef",        label = "Ice Cream Chef (Lv 2125)" },
+    { id = "IceCreamIslandNhiệm vụ",tier = 2, level = 2150, mob = "Ice Cream Commander",   label = "Ice Cream Commander (Lv 2150)" },
+    { id = "CakeNhiệm vụ2",         tier = 1, level = 2250, mob = "Baking Staff",          label = "Baking Staff (Lv 2250)" },
+    { id = "CakeNhiệm vụ2",         tier = 2, level = 2275, mob = "Head Baker",            label = "Head Baker (Lv 2275)" },
+    { id = "ChocNhiệm vụ1",         tier = 1, level = 2300, mob = "Cocoa Warrior",         label = "Cocoa Warrior (Lv 2300)" },
+    { id = "ChocNhiệm vụ1",         tier = 2, level = 2325, mob = "Chocolate Bar Battler", label = "Chocolate Bar Battler (Lv 2325)" },
+    { id = "ChocNhiệm vụ2",         tier = 1, level = 2350, mob = "Sweet Thief",           label = "Sweet Thief (Lv 2350)" },
+    { id = "ChocNhiệm vụ2",         tier = 2, level = 2375, mob = "Candy Rebel",           label = "Candy Rebel (Lv 2375)" },
+    { id = "CandyNhiệm vụ1",        tier = 1, level = 2400, mob = "Candy Pirate",          label = "Candy Pirate (Lv 2400)" },
+    { id = "CandyNhiệm vụ1",        tier = 2, level = 2425, mob = "Snow Demon",            label = "Snow Demon (Lv 2425)" },
+    { id = "TikiNhiệm vụ1",         tier = 1, level = 2450, mob = "Isle Outlaw",           label = "Isle Outlaw (Lv 2450)" },
+    { id = "TikiNhiệm vụ1",         tier = 2, level = 2475, mob = "Island Boy",            label = "Island Boy (Lv 2475)" },
+    { id = "TikiNhiệm vụ2",         tier = 1, level = 2500, mob = "Sun-kissed Warrior",    label = "Sun-kissed Warrior (Lv 2500)" },
+    { id = "TikiNhiệm vụ2",         tier = 2, level = 2525, mob = "Isle Champion",         label = "Isle Champion (Lv 2525)" },
+    { id = "TikiNhiệm vụ3",         tier = 1, level = 2550, mob = "Serpent Hunter",        label = "Serpent Hunter (Lv 2550)" },
+    { id = "TikiNhiệm vụ3",         tier = 2, level = 2575, mob = "Skull Slayer",          label = "Skull Slayer (Lv 2575)" },
+    { id = "SubmergedNhiệm vụ1",    tier = 1, level = 2600, mob = "Reef Bandit",           label = "Reef Bandit (Lv 2600)" },
+    { id = "SubmergedNhiệm vụ1",    tier = 2, level = 2625, mob = "Coral Pirate",          label = "Coral Pirate (Lv 2625)" },
+    { id = "SubmergedNhiệm vụ2",    tier = 1, level = 2650, mob = "Sea Chanter",           label = "Sea Chanter (Lv 2650)" },
+    { id = "SubmergedNhiệm vụ2",    tier = 2, level = 2675, mob = "Ocean Prophet",         label = "Ocean Prophet (Lv 2675)" },
+    { id = "SubmergedNhiệm vụ3",    tier = 2, level = 2700, mob = "Grand Devotee",         label = "Grand Devotee (Lv 2700)" },
 }
 M.spawns = {
     ["Monkey"] = Vector3.new(-1866.3, 29.9, 21.6),
@@ -2374,7 +2374,7 @@ M.kills = {
 M.bosses = {
     { name = "Chef", level = 55, pos = Vector3.new(-1120.5, 54.7, 4121.2) },
     { name = "Yeti", level = 110, pos = Vector3.new(1181.7, 104.0, -1616.9) },
-    { name = "Mob บอสเป้าหมาย", level = 120, pos = Vector3.new(-2880.7, 6.7, 5430.9) },
+    { name = "Mob Boss mục tiêu", level = 120, pos = Vector3.new(-2880.7, 6.7, 5430.9) },
     { name = "Saber Expert", level = 200, pos = Vector3.new(-1527.2, 34.1, -33.2) },
     { name = "Warden", level = 230, pos = Vector3.new(5623.2, 1.4, 733.8) },
     { name = "Magma General", level = 350, pos = Vector3.new(-5625.7, 55.4, 8623.0) },
@@ -2504,8 +2504,8 @@ function M.startQuest()
     local c = commF()
     if not c then return end
     local q = M.selected or M.bestForLevel()
-    pcall(function() return c:InvokeServer("Startเควสต์", q.id, q.tier) end)
-    if M._core then M._core.info("Startเควสต์", q.id, q.tier, q.label) end
+    pcall(function() return c:InvokeServer("StartNhiệm vụ", q.id, q.tier) end)
+    if M._core then M._core.info("StartNhiệm vụ", q.id, q.tier, q.label) end
 end
 
 function M.addPoint(stat, amount)
@@ -2642,7 +2642,7 @@ function M.setFarm(on)
     M._fruitSkip = setmetatable({}, { __mode = "k" })
     M._fruitTries = setmetatable({}, { __mode = "k" })
     M._decollided = setmetatable({}, { __mode = "k" })
-    if on and not M.selected and M._ui then M._ui.notify("เควสต์อัตโนมัติ: " .. M.bestForLevel().label) end
+    if on and not M.selected and M._ui then M._ui.notify("Tự động nhiệm vụ: " .. M.bestForLevel().label) end
     if on then
         M._farmGen = (M._farmGen or 0) + 1
         M._lastTick = os.clock()
@@ -2726,9 +2726,9 @@ function M.setMaterialFarm(on)
         local list = M.currentList()
         local src = M._matMob or (list[1] and list[1].mob)
         local q = src and entryByMob(list, src)
-        if not q then if M._ui then M._ui.notify("เลือกวัสดุก่อน") end return end
+        if not q then if M._ui then M._ui.notify("Chọn vật liệu trước") end return end
         M.selected, M._curKey = q, nil
-        if M._ui then M._ui.notify("ฟาร์มวัสดุ: " .. src) end
+        if M._ui then M._ui.notify("Farm vật liệu: " .. src) end
     end
     M.setFarm(on)
 end
@@ -2792,59 +2792,59 @@ function M.init(Core, UI)
     local combat = Core.modules.combat
 
     local function buildFarm(page, mobs, bosses, saber, materials)
-        UI.toggle(page, "ฟาร์มเลเวลอัตโนมัติ", "รับเควสต์ ไปหาม็อบ และโจมตี", false, function(s) M.setFarm(s) end)
-        UI.toggle(page, "ฟาร์มม็อบใกล้สุด", "ฟาร์มม็อบที่ใกล้ที่สุดโดยไม่รับเควสต์", false, function(s) M.setNearestFarm(s) end)
+        UI.toggle(page, "Tự động farm cấp", "Nhận nhiệm vụ Tới mob và tấn công", false, function(s) M.setFarm(s) end)
+        UI.toggle(page, "Farm mob gần nhất", "Farm mob gần nhất không nhận nhiệm vụ", false, function(s) M.setNearestFarm(s) end)
         if materials then
-            UI.toggle(page, "ไปเกาะถัดไปอัตโนมัติ", "ฟาร์มม็อบตามเลเวลและไปเกาะถัดไป", false, function(s) M.setAutoNextIsland(s) end)
+            UI.toggle(page, "Tự động tới đảo tiếp theo", "Farm mob theo cấp và tới đảo tiếp theo", false, function(s) M.setAutoNextIsland(s) end)
         end
         local labels = { "Auto (by level)" }
         for _, q in ipairs(mobs) do labels[#labels + 1] = q.label end
-        UI.dropdown(page, "เควสต์", "ม็อบเป้าหมาย (อัตโนมัติตามเลเวล)", labels, function(sel)
+        UI.dropdown(page, "Nhiệm vụ", "Mob mục tiêu (Tự động theo cấp)", labels, function(sel)
             if sel == "Auto (by level)" then M.selected = nil
             else for _, q in ipairs(mobs) do if q.label == sel then M.selected = q; break end end end
             M._curKey = nil
         end)
-        UI.slider(page, "ระยะยกตัว", "จำนวน Studs เหนือม็อบ", 0, 40, M.config.heightOffset, function(v) M.config.heightOffset = v end)
-        UI.toggle(page, "รวมม็อบ", "รวมม็อบไว้จุดเดียวใต้ตัวคุณ", false, function(s) M.config.bring = s end)
+        UI.slider(page, "Tầm nâng", "Số lượng Studs Trên mob", 0, 40, M.config.heightOffset, function(v) M.config.heightOffset = v end)
+        UI.toggle(page, "Gom mob", "Gom mob về một điểm dưới chân bạn", false, function(s) M.config.bring = s end)
 
-        UI.toggle(page, "โจมตีม็อบอัตโนมัติ", "โจมตีม็อบใกล้สุดโดยไม่ต้องเปิดฟาร์ม", false, function(s)
+        UI.toggle(page, "Tự động tấn công mob", "Tấn công mob gần nhất không cần bật farm", false, function(s)
             if combat then combat.setMobAuto(s) end
         end)
-        UI.slider(page, "ระยะโจมตี", "รัศมีตรวจจับม็อบ", 1, 300, combat and combat.config.range or 120, function(v)
+        UI.slider(page, "Tầm đánh", "Bán kính phát hiện mob", 1, 300, combat and combat.config.range or 120, function(v)
             if combat then combat.config.range = v end
         end)
 
-        UI.dropdown(page, "ถืออาวุธอัตโนมัติ", "อาวุธที่ใช้ระหว่างฟาร์ม", { "Melee", "Sword", "Gun", "Fruit" }, function(s) M.config.equipType = s end)
-        UI.toggle(page, "ถืออาวุธอัตโนมัติ on", "ถืออาวุธที่เลือกเพื่อฟาร์ม", false, function(s) M.config.equip = s end)
+        UI.dropdown(page, "Tự động cầm vũ khí", "Vũ khí dùng khi farm", { "Melee", "Sword", "Gun", "Fruit" }, function(s) M.config.equipType = s end)
+        UI.toggle(page, "Tự động cầm vũ khí on", "Cầm vũ khí đã chọn để farm", false, function(s) M.config.equip = s end)
 
-        UI.section(page, "บอส")
+        UI.section(page, "Boss")
         local bl = {}
         for _, b in ipairs(bosses) do bl[#bl + 1] = ("%s (Lv %d)"):format(b.name, b.level) end
-        UI.dropdown(page, "บอสเป้าหมาย", "บอสเป้าหมาย to farm (long respawn)", bl, function(sel)
+        UI.dropdown(page, "Boss mục tiêu", "Boss mục tiêu to farm (long respawn)", bl, function(sel)
             for _, b in ipairs(bosses) do if ("%s (Lv %d)"):format(b.name, b.level) == sel then M.selectedBoss = b; break end end
         end)
-        UI.toggle(page, "Farm บอสเป้าหมาย", "ไปหาบอสและกำจัดเมื่อเกิดใหม่", false, function(s) M.setBossFarm(s) end)
+        UI.toggle(page, "Farm Boss mục tiêu", "Tới Boss và tiêu diệt khi hồi sinh", false, function(s) M.setBossFarm(s) end)
         if saber then
-            UI.toggle(page, "Saber อัตโนมัติ", "ฟาร์ม Saber Expert เพื่อปลดล็อก Saber", false, function(s)
+            UI.toggle(page, "Saber Tự động", "Farm Saber Expert Để mở khóa Saber", false, function(s)
                 if s then for _, b in ipairs(bosses) do if b.name == "Saber Expert" then M.selectedBoss = b; break end end end
                 M.setBossFarm(s)
             end)
         end
 
         if materials then
-            UI.section(page, "วัสดุ")
+            UI.section(page, "Vật liệu")
             local mlabels = {}
             for _, m in ipairs(materials) do mlabels[#mlabels + 1] = m.mat .. "  (" .. m.mob .. ")" end
-            UI.dropdown(page, "วัสดุ", "วัสดุ to farm (its source mob)", mlabels, function(sel)
+            UI.dropdown(page, "Vật liệu", "Vật liệu to farm (its source mob)", mlabels, function(sel)
                 for _, m in ipairs(materials) do if (m.mat .. "  (" .. m.mob .. ")") == sel then M._matMob = m.mob; break end end
             end)
-            UI.toggle(page, "ฟาร์มวัสดุ", "ฟาร์มม็อบต้นทางของวัสดุที่เลือก", false, function(s) M.setMaterialFarm(s) end)
+            UI.toggle(page, "Farm vật liệu", "Farm mob nguồn của vật liệu đã chọn", false, function(s) M.setMaterialFarm(s) end)
         end
 
-        UI.section(page, "ค่าสถานะ")
-        UI.dropdown(page, "ค่าสถานะ", "ค่าสถานะ to level up", M.stats, function(s) M.config.stat = s end)
-        UI.slider(page, "จำนวน", "แต้มต่อครั้ง", 1, 100, M.config.statAmount, function(v) M.config.statAmount = v end)
-        UI.toggle(page, "เพิ่มแต้มอัตโนมัติ", "ใช้แต้มอย่างต่อเนื่อง", false, function(s) M.setStatAuto(s) end)
+        UI.section(page, "Chỉ số")
+        UI.dropdown(page, "Chỉ số", "Chỉ số to level up", M.stats, function(s) M.config.stat = s end)
+        UI.slider(page, "Số lượng", "Điểm mỗi lần", 1, 100, M.config.statAmount, function(v) M.config.statAmount = v end)
+        UI.toggle(page, "Tự động thêm điểm", "Dùng điểm liên tục", false, function(s) M.setStatAuto(s) end)
     end
 
     buildFarm(UI.page("Farm"), M.sea1, M.bosses, true, nil)
@@ -2859,7 +2859,7 @@ return M
 end)()
 
 genv.__BF_PLAYER = (function()
--- Player: ESP, mobility (ทะลุกำแพง / เดินบนน้ำ / Speed / Jump), Haki keep-on, ป้องกัน AFK.
+-- Player: ESP, mobility (Xuyên tường / Đi trên nước / Speed / Jump), Haki keep-on, Phòng thủ AFK.
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 local RS = game:GetService("ReplicatedStorage")
@@ -2978,22 +2978,22 @@ function M.init(Core, UI)
 
     local page = UI.page("Player")
 
-    UI.toggle(page, "ESP ผู้เล่น", "แสดงตำแหน่งและระยะผู้เล่น", true, function(s) M.setESP(s) end)
+    UI.toggle(page, "ESP Người chơi", "Hiển thị vị trí và khoảng cách người chơi", true, function(s) M.setESP(s) end)
 
-    UI.section(page, "การเคลื่อนที่")
-    UI.toggle(page, "ทะลุกำแพง", "เดินทะลุกำแพง", false, function(s) M.config.noclip = s end)
-    UI.toggle(page, "เดินบนน้ำ", "สร้างพื้นล่องหนเหนือน้ำ", true, function(s) M.config.walkWater = s end)
-    UI.toggle(page, "เพิ่มความเร็ว", "เดินเร็วขึ้น", false, function(s) M.config.speedOn = s end)
-    UI.slider(page, "ความเร็วเดิน", "ค่าความเร็ว", 16, 300, M.config.walkSpeed, function(v) M.config.walkSpeed = v end)
-    UI.toggle(page, "กระโดดสูง", "กระโดดได้สูงขึ้น", false, function(s) M.config.jumpOn = s end)
-    UI.slider(page, "พลังการกระโดด", "ค่าการกระโดด", 50, 500, M.config.jumpPower, function(v) M.config.jumpPower = v end)
+    UI.section(page, "Di chuyển")
+    UI.toggle(page, "Xuyên tường", "Đi xuyên tường", false, function(s) M.config.noclip = s end)
+    UI.toggle(page, "Đi trên nước", "Tạo sàn vô hình trên nước", true, function(s) M.config.walkWater = s end)
+    UI.toggle(page, "Tăng tốc độ", "Đi nhanh hơn", false, function(s) M.config.speedOn = s end)
+    UI.slider(page, "Tốc độ đi bộ", "Giá trị tốc độ", 16, 300, M.config.walkSpeed, function(v) M.config.walkSpeed = v end)
+    UI.toggle(page, "Nhảy cao", "Nhảy cao hơn", false, function(s) M.config.jumpOn = s end)
+    UI.slider(page, "Lực nhảy", "Giá trị nhảy", 50, 500, M.config.jumpPower, function(v) M.config.jumpPower = v end)
 
-    UI.section(page, "ฮาคิ")
-    UI.toggle(page, "เปิด Ken อัตโนมัติ", "เปิดฮาคิสังเกตตลอด (ต้องปลดล็อกแล้ว)", true, function(s) M.setKen(s) end)
-    UI.toggle(page, "เปิด Buso อัตโนมัติ", "เปิดฮาคิเกราะตลอด (ต้องปลดล็อกแล้ว)", true, function(s) M.setBuso(s) end)
+    UI.section(page, "Haki")
+    UI.toggle(page, "Bật Ken Tự động", "Bật Haki Quan sát liên tục (Phải mở khóa trước)", true, function(s) M.setKen(s) end)
+    UI.toggle(page, "Bật Buso Tự động", "Bật Haki Vũ trang liên tục (Phải mở khóa trước)", true, function(s) M.setBuso(s) end)
 
-    UI.section(page, "เครื่องมือ")
-    UI.toggle(page, "ป้องกัน AFK", "ป้องกันการเตะเมื่ออยู่นิ่ง 20 นาที (เปิดไว้)", true, function(s) M.setAntiAfk(s) end)
+    UI.section(page, "Công cụ")
+    UI.toggle(page, "Phòng thủ AFK", "Chống bị kick khi đứng yên 20 Phút (Để bật)", true, function(s) M.setAntiAfk(s) end)
 
     Core.track(RunService.Heartbeat:Connect(function()
         if not M._espOn then return end
@@ -3064,7 +3064,7 @@ return M
 end)()
 
 genv.__BF_FRUITS = (function()
--- ผลไม้s: devil-fruit finder/teleport + gacha rolls.
+-- Tráis: devil-fruit finder/teleport + gacha rolls.
 local Players = game:GetService("Players")
 local RS = game:GetService("ReplicatedStorage")
 local LP = Players.LocalPlayer
@@ -3093,7 +3093,7 @@ local function commF() local r = RS:FindFirstChild("Remotes"); return r and r:Fi
 function M.getStock()
     local c = commF()
     if not c then return {} end
-    local ok, map = pcall(function() return c:InvokeServer("Getผลไม้s", false) end)
+    local ok, map = pcall(function() return c:InvokeServer("GetTráis", false) end)
     return (ok and type(map) == "table") and map or {}
 end
 
@@ -3106,8 +3106,8 @@ end
 function M.buy(name)
     local c = commF()
     if not (c and name) then return end
-    local ok, res = pcall(function() return c:InvokeServer("PurchaseRawผลไม้", name, false) end)
-    if M._core then M._core.info("PurchaseRawผลไม้", name, "ok=" .. tostring(ok), "res=" .. tostring(res)) end
+    local ok, res = pcall(function() return c:InvokeServer("PurchaseRawTrái", name, false) end)
+    if M._core then M._core.info("PurchaseRawTrái", name, "ok=" .. tostring(ok), "res=" .. tostring(res)) end
     return res
 end
 
@@ -3120,7 +3120,7 @@ function M.setSnipe(on)
                 for _, v in pairs(M.getStock()) do
                     if type(v) == "table" and v.OnSale and v.ColorName == M.selectedFruit then
                         M.buy(v.ColorName)
-                        if M._ui then M._ui.notify("ซื้อสำเร็จ: " .. v.ColorName) end
+                        if M._ui then M._ui.notify("Mua thành công: " .. v.ColorName) end
                     end
                 end
             end
@@ -3141,8 +3141,8 @@ function M.storeHeld()
             if t:IsA("Tool") then
                 local orig = t:GetAttribute("OriginalName")
                 if orig and tostring(orig):find("-") then
-                    pcall(function() c:InvokeServer("Storeผลไม้", orig, t) end)
-                    if M._core then M._core.info("Storeผลไม้", orig) end
+                    pcall(function() c:InvokeServer("StoreTrái", orig, t) end)
+                    if M._core then M._core.info("StoreTrái", orig) end
                 end
             end
         end
@@ -3159,7 +3159,7 @@ end
 
 local function dealerName()
     local info = M._core and M._core.modules.info
-    return (info and info.sea == "Sea2") and "Advancedผลไม้Dealer" or "ผลไม้Dealer"
+    return (info and info.sea == "Sea2") and "AdvancedTráiDealer" or "TráiDealer"
 end
 
 function M.openDealer()
@@ -3167,7 +3167,7 @@ function M.openDealer()
         require(RS.Controllers.UI.FruitShop):Open(dealerName())
     end)
     if not ok and M._core then M._core.warn("openDealer failed:", tostring(err)) end
-    if not ok and M._ui then M._ui.notify("ไม่สามารถเปิดเมนูร้านค้าได้") end
+    if not ok and M._ui then M._ui.notify("Không thể mở menu cửa hàng") end
 end
 
 function M.awakenAll()
@@ -3179,7 +3179,7 @@ function M.awakenAll()
         if ok and v == 1 then bought = bought + 1 else break end
         task.wait(0.25)
     end
-    if M._ui then M._ui.notify(bought > 0 and ("ปลุกพลังแล้ว " .. bought .. " สกิล") or "ไม่มีสิ่งให้ปลุกพลัง (ต้องมี Fragments และผลไม้ที่ถือ)") end
+    if M._ui then M._ui.notify(bought > 0 and ("Đã thức tỉnh " .. bought .. " Kỹ năng") or "Không có gì để thức tỉnh (Phải có Fragments và trái đang cầm)") end
     if M._core then M._core.info("Awaken all", "count=" .. bought) end
 end
 
@@ -3187,7 +3187,7 @@ function M.openAwakening()
     local c = commF()
     if c then pcall(function() c:InvokeServer("AwakeningChanger", "Check") end) end
     local ok = pcall(function() require(RS.Controllers.UI.Awakening):Open() end)
-    if M._ui then M._ui.notify(ok and "เปิดเมนูปลุกพลังแล้ว" or "การปลุกพลังต้องทำเรดก่อน (ดูบันทึก)") end
+    if M._ui then M._ui.notify(ok and "Đã mở menu thức tỉnh" or "Cần làm Raid trước khi thức tỉnh (Xem log)") end
     if M._core then M._core.info("Awakening", "open ok=" .. tostring(ok)) end
 end
 
@@ -3215,7 +3215,7 @@ function M.setRandom(on)
     M._core.spawn(function()
         while M._random do
             local ok, p = pcall(M.rollGacha)
-            if M._ui then M._ui.notify("กำลังสุ่มกาชาผลไม้") end
+            if M._ui then M._ui.notify("Đang quay Gacha trái") end
             local cd = M.config.randomCooldown
             if ok and p then
                 for i = 2, p.n do
@@ -3223,11 +3223,11 @@ function M.setRandom(on)
                 end
             end
             while M._random and cd > 0 do
-                M._setStatus(("กาชา: สุ่มครั้งถัดไปใน %d วินาที"):format(cd))
+                M._setStatus(("Gacha: Lần quay tiếp theo trong %d Giây"):format(cd))
                 task.wait(1); cd = cd - 1
             end
         end
-        M._setStatus("กาชา: ปิด")
+        M._setStatus("Gacha: Tắt")
     end)
 end
 
@@ -3350,7 +3350,7 @@ function M.setChestFarm(on)
                 local pending = {}
                 for _, ch in ipairs(M.chests()) do if not M._collected[ch.model] then pending[#pending + 1] = ch end end
                 if #pending == 0 then
-                    if M._ui then M._ui.notify("ไม่มีหีบให้เก็บ") end
+                    if M._ui then M._ui.notify("Không có rương để mở") end
                     M._collected = {}; task.wait(3)
                 else
                     table.sort(pending, function(a, b) return (a.pos - h.Position).Magnitude < (b.pos - h.Position).Magnitude end)
@@ -3402,28 +3402,28 @@ end
 function M.init(Core, UI)
     M._core, M._ui = Core, UI
 
-    local fp = UI.page("ผลไม้")
-    UI.toggle(fp, "ESP ผลไม้", "แสดงผลไม้ที่อยู่บนพื้น", false, function(s) M.setFruitESP(s) end)
-    UI.toggle(fp, "เก็บผลไม้", "เก็บผลไม้บนพื้นที่ใกล้ที่สุด", false, function(s) M.setCollect(s) end)
-    UI.toggle(fp, "เก็บผลไม้อัตโนมัติ", "เก็บผลไม้เข้ากระเป๋าอัตโนมัติ", false, function(s) M.setStore(s) end)
+    local fp = UI.page("Trái")
+    UI.toggle(fp, "ESP Trái", "Hiển thị trái trên mặt đất", false, function(s) M.setFruitESP(s) end)
+    UI.toggle(fp, "Nhặt trái", "Nhặt trái trên khu vực gần nhất", false, function(s) M.setCollect(s) end)
+    UI.toggle(fp, "Tự động nhặt trái", "Tự động nhặt trái vào túi", false, function(s) M.setStore(s) end)
 
-    UI.section(fp, "ร้านขายผลไม้")
+    UI.section(fp, "Shop bán trái")
     local names = M.fruitNames()
     if #names == 0 then names = { "(open dealer / retry)" } end
-    UI.dropdown(fp, "ผลไม้", "ผลไม้ที่ต้องการซื้อเมื่อมีขาย", names, function(sel) M.selectedFruit = sel end)
-    UI.toggle(fp, "ซื้อผลไม้เป้าหมายอัตโนมัติ", "ซื้อผลไม้ที่เลือกเมื่อมีขาย", false, function(s) M.setSnipe(s) end)
-    UI.toggle(fp, "สุ่มผลไม้อัตโนมัติ", "สุ่มกาชาผลไม้กับ Zioles ตามคูลดาวน์", false, function(s) M.setRandom(s) end)
-    UI.button(fp, "สต็อกผลไม้", "เปิดเมนูร้านขายผลไม้ตามทะเล", function() M.openDealer() end)
-    UI.button(fp, "ปลุกพลังทุกสกิล", "ซื้อการปลุกพลังทั้งหมดของผลไม้ที่ถือ (ใช้ Fragments)", function() M.awakenAll() end)
-    UI.button(fp, "เมนูปลุกพลัง", "เปิดเมนูปลุกพลัง (การปลุกเต็มต้องทำเรด)", function() M.openAwakening() end)
-    local gStat = UI.section(fp, "กาชา: ปิด")
+    UI.dropdown(fp, "Trái", "Trái muốn mua khi có bán", names, function(sel) M.selectedFruit = sel end)
+    UI.toggle(fp, "Tự động mua trái mục tiêu", "Mua trái đã chọn khi có bán", false, function(s) M.setSnipe(s) end)
+    UI.toggle(fp, "Tự động quay trái", "Quay Gacha trái với Zioles Theo hồi chiêu", false, function(s) M.setRandom(s) end)
+    UI.button(fp, "Kho trái", "Mở menu shop trái theo biển", function() M.openDealer() end)
+    UI.button(fp, "Thức tỉnh tất cả kỹ năng", "Mua toàn bộ thức tỉnh của trái đang cầm (Dùng Fragments)", function() M.awakenAll() end)
+    UI.button(fp, "Menu thức tỉnh", "Mở menu thức tỉnh (Thức tỉnh toàn bộ cần làm Raid)", function() M.openAwakening() end)
+    local gStat = UI.section(fp, "Gacha: Tắt")
     local gLbl = gStat and gStat:FindFirstChildWhichIsA("TextLabel")
     function M._setStatus(t) if gLbl then gLbl.Text = t end end
 
     local mp = UI.page("Farm")
-    UI.section(mp, "หีบสมบัติ")
-    UI.toggle(mp, "ESP หีบสมบัติ", "แสดงหีบสมบัติบนแผนที่", false, function(s) M.setChestESP(s) end)
-    UI.toggle(mp, "เก็บหีบอัตโนมัติ", "วาร์ปเก็บหีบทีละใบ โดยเริ่มจากใบที่ใกล้สุด", false, function(s) M.setChestFarm(s) end)
+    UI.section(mp, "Rương báu")
+    UI.toggle(mp, "ESP Rương báu", "Hiển thị rương báu trên bản đồ", false, function(s) M.setChestESP(s) end)
+    UI.toggle(mp, "Tự động mở rương", "Dịch chuyển mở rương từng cái Bắt đầu từ cái gần nhất", false, function(s) M.setChestFarm(s) end)
 
     Core.register("fruits", M)
     return M
@@ -3447,7 +3447,7 @@ function M.buy(action, arg)
     end)
     if M._core then M._core.info("Shop", action, tostring(arg), "ok=" .. tostring(ok), "res=" .. tostring(res)) end
     if M._ui then
-        M._ui.notify(ok and ("ซื้อ " .. tostring(arg or action) .. " (res " .. tostring(res) .. ")") or "ร้านค้าผิดพลาด")
+        M._ui.notify(ok and ("Mua " .. tostring(arg or action) .. " (res " .. tostring(res) .. ")") or "Lỗi cửa hàng")
     end
 end
 
@@ -3509,9 +3509,9 @@ function M.setAutoLegendary(on)
                 local res = M.buyLegendary()
                 if M._core then M._core.info("LegendarySword", name, "res=" .. tostring(res)) end
                 if res == 1 then
-                    if M._ui then M._ui.notify("ซื้อดาบตำนานแล้ว: " .. name) end
+                    if M._ui then M._ui.notify("Đã mua kiếm huyền thoại: " .. name) end
                 elseif res == 2 then
-                    if M._ui then M._ui.notify("มีอยู่แล้ว: " .. name) end
+                    if M._ui then M._ui.notify("Đã có sẵn: " .. name) end
                     M._legendaryOn = false
                     if M._legendaryToggle then M._legendaryToggle.Set(false) end
                 end
@@ -3540,7 +3540,7 @@ function M.setRengoku(on)
     M._rengokuOn = on and true or false
     if not (M._rengokuOn and M._core) then return end
     local c = commF()
-    if not c then if M._ui then M._ui.notify("ไม่พบระบบร้านค้า") end return end
+    if not c then if M._ui then M._ui.notify("Không tìm thấy hệ thống cửa hàng") end return end
     M._core.spawn(function()
         local tp = M._core.modules.teleport
         while M._rengokuOn do
@@ -3551,14 +3551,14 @@ function M.setRengoku(on)
                 local ok, res = pcall(function() return c:InvokeServer("OpenRengoku") end)
                 if M._core then M._core.info("OpenRengoku", "ok=" .. tostring(ok), tostring(res)) end
                 if ok and res then
-                    if M._ui then M._ui.notify("เปิดหีบ Rengoku แล้ว") end
+                    if M._ui then M._ui.notify("Mở rương Rengoku rồi") end
                     M._rengokuOn = false
                     if M._rengokuToggle then M._rengokuToggle.Set(false) end
                     return
                 end
             else
                 if tp then tp.go(M.iceCastle + Vector3.new(0, 40, 0)) end
-                if M._ui then M._ui.notify("กำลังค้นหาหีบ Rengoku...") end
+                if M._ui then M._ui.notify("Đang tìm rương Rengoku...") end
             end
             task.wait(1.5)
         end
@@ -3570,40 +3570,40 @@ function M.init(Core, UI)
 
     local function buildShop(page, d)
         if #d.swords > 0 then
-            UI.section(page, "ดาบ")
-            for _, s in ipairs(d.swords) do UI.button(page, s, "ซื้อดาบนี้", function() M.buy("BuyItem", s) end) end
+            UI.section(page, "Kiếm")
+            for _, s in ipairs(d.swords) do UI.button(page, s, "Mua kiếm này", function() M.buy("BuyItem", s) end) end
         end
         if #d.guns > 0 then
-            UI.section(page, "ปืน")
-            for _, g in ipairs(d.guns) do UI.button(page, g, "ซื้อปืนนี้", function() M.buy("BuyItem", g) end) end
+            UI.section(page, "Súng")
+            for _, g in ipairs(d.guns) do UI.button(page, g, "Mua súng này", function() M.buy("BuyItem", g) end) end
         end
         if #d.styles > 0 then
-            UI.section(page, "วิชาต่อสู้")
-            for _, st in ipairs(d.styles) do UI.button(page, st[1], "ซื้อวิชานี้", function() M.buy(st[2], true) end) end
+            UI.section(page, "Kỹ năng chiến đấu")
+            for _, st in ipairs(d.styles) do UI.button(page, st[1], "Mua kỹ năng này", function() M.buy(st[2], true) end) end
         end
         if #d.haki > 0 then
-            UI.section(page, "ฮาคิและการเคลื่อนที่")
-            for _, h in ipairs(d.haki) do UI.button(page, h, "ซื้อ " .. h, function() M.buy("BuyHaki", h) end) end
+            UI.section(page, "Haki và di chuyển")
+            for _, h in ipairs(d.haki) do UI.button(page, h, "Mua " .. h, function() M.buy("BuyHaki", h) end) end
         end
         if #d.items > 0 then
-            UI.section(page, "เครื่องประดับ")
-            for _, it in ipairs(d.items) do UI.button(page, it, "ซื้อไอเท็มนี้", function() M.buy("BuyItem", it) end) end
+            UI.section(page, "Phụ kiện")
+            for _, it in ipairs(d.items) do UI.button(page, it, "Mua vật phẩm này", function() M.buy("BuyItem", it) end) end
         end
     end
 
     local function buildLegendary(page)
-        UI.section(page, "ดาบระดับตำนาน (ร้านสุ่ม)")
+        UI.section(page, "Kiếm huyền thoại (Shop ngẫu nhiên)")
         local want = { "Any" }
         for _, s in ipairs(M.legendary) do want[#want + 1] = s end
-        UI.dropdown(page, "ดาบเป้าหมาย", "เลือกดาบที่จะซื้อ (อะไรก็ได้ = ซื้อที่มีขาย)", want, function(sel) M._legendaryWant = sel end)
-        UI.button(page, "ซื้อ now (if present)", "ซื้อ the sword on sale right now", function()
+        UI.dropdown(page, "Kiếm mục tiêu", "Chọn kiếm để mua (Gì cũng được = Mua khi có bán)", want, function(sel) M._legendaryWant = sel end)
+        UI.button(page, "Mua now (if present)", "Mua the sword on sale right now", function()
             local name = M.legendaryOnSale()
-            if not name then UI.notify("ไม่พบร้านขายดาบตำนาน"); return end
-            if M._legendaryWant ~= "Any" and name ~= M._legendaryWant then UI.notify("กำลังขาย: " .. name .. " (ไม่ใช่เป้าหมาย)"); return end
+            if not name then UI.notify("Không tìm thấy shop bán kiếm huyền thoại"); return end
+            if M._legendaryWant ~= "Any" and name ~= M._legendaryWant then UI.notify("Đang bán: " .. name .. " (Không phải mục tiêu)"); return end
             local res = M.buyLegendary()
-            UI.notify(res == 1 and ("ซื้อแล้ว: " .. name) or res == 0 and "เงินไม่พอ" or res == 2 and "มีอยู่แล้ว" or "ของหมด")
+            UI.notify(res == 1 and ("Đã mua: " .. name) or res == 0 and "Không đủ tiền" or res == 2 and "Đã có sẵn" or "Hết hàng")
         end)
-        M._legendaryToggle = UI.toggle(page, "ซื้อดาบตำนานอัตโนมัติ", "ตรวจร้านสุ่มและซื้อเมื่อดาบปรากฏ", false, function(s) M.setAutoLegendary(s) end)
+        M._legendaryToggle = UI.toggle(page, "Tự động mua kiếm huyền thoại", "Kiểm tra shop ngẫu nhiên và mua khi kiếm xuất hiện", false, function(s) M.setAutoLegendary(s) end)
     end
 
     buildShop(UI.page("Shop"), { swords = M.swords, guns = M.guns, styles = M.styles, haki = M.haki, items = M.items })
@@ -3612,8 +3612,8 @@ function M.init(Core, UI)
     if shop2 then
         buildShop(shop2, M.sea2)
         buildLegendary(shop2)
-        UI.section(shop2, "ดาบพิเศษ")
-        M._rengokuToggle = UI.toggle(shop2, "Rengoku อัตโนมัติ", "ไปหีบ Ice Castle แล้วเปิดอัตโนมัติ (ปิดเองเมื่อสำเร็จ)", false, function(s) M.setRengoku(s) end)
+        UI.section(shop2, "Kiếm đặc biệt")
+        M._rengokuToggle = UI.toggle(shop2, "Rengoku Tự động", "Tới rương Ice Castle rồi tự động bật (Tự động tắt khi hoàn thành)", false, function(s) M.setRengoku(s) end)
     end
 
     local shop3 = UI.page("Shop 3")
@@ -3778,9 +3778,9 @@ function M.setAutoRaid(on)
                         tp.go(part.Position + Vector3.new(0, 12, 0))
                     end
                     combat.attackOnce(target)
-                    M._status("เรด: กำลังกำจัดศัตรู")
+                    M._status("Raid: Đang tiêu diệt kẻ địch")
                 else
-                    M._status("เรด: รอเวฟถัดไป")
+                    M._status("Raid: Chờ đợt tiếp theo")
                 end
                 task.wait(0.35)
             else
@@ -3788,7 +3788,7 @@ function M.setAutoRaid(on)
                 if not chipTool() then M.buyChip(); task.wait(0.8) end
                 local eq = equipChip()
                 if not eq then
-                    M._status("เรด: ไม่มี Microchip — ซื้อหรือถือไว้ก่อน")
+                    M._status("Raid: Không có Microchip — Mua hoặc cầm trước")
                     if M._core then M._core.warn("auto raid: chip not equipped (found=" .. tostring(chipTool() ~= nil) .. ")") end
                     task.wait(1.5)
                 else
@@ -3797,7 +3797,7 @@ function M.setAutoRaid(on)
                     task.wait(1.6)
                     equipChip()
                     local n = triggerAround(loc.button, 60)
-                    M._status(("เรด: กำลังกดปุ่ม... ชิป=%s กดแล้ว=%d"):format(tostring(chipEquipped()), n))
+                    M._status(("Raid: Đang nhấn nút... Chip=%s Đã nhấn=%d"):format(tostring(chipEquipped()), n))
                     if M._core then M._core.info("auto raid", "tube button", "chip=" .. tostring(chipEquipped()), "n=" .. n) end
                     task.wait(2.5)
                 end
@@ -3809,35 +3809,35 @@ end
 
 function M.teleportEvent()
     local st = spiritTree()
-    if not st then if M._ui then M._ui.notify("ไม่พบระบบอีเวนต์") end return end
+    if not st then if M._ui then M._ui.notify("Không tìm thấy hệ thống sự kiện") end return end
     local ok = pcall(function() return st:InvokeServer("TeleportToEvent") end)
-    if M._ui then M._ui.notify(ok and "กำลังวาร์ปไปอีเวนต์..." or "ไม่มีอีเวนต์ที่กำลังทำงาน") end
+    if M._ui then M._ui.notify(ok and "Đang dịch chuyển tới sự kiện..." or "Không có sự kiện đang diễn ra") end
 end
 function M.eliteHunter()
     local c = commF(); if not c then return end
     local ok, v = pcall(function() return c:InvokeServer("EliteHunter") end)
     if M._core then M._core.info("EliteHunter", "ok=" .. tostring(ok), tostring(v)) end
-    if M._ui then M._ui.notify(ok and "รับภารกิจ Elite Hunter แล้ว" or "Elite Hunter ผิดพลาด") end
+    if M._ui then M._ui.notify(ok and "Nhận nhiệm vụ Elite Hunter rồi" or "Elite Hunter Lỗi") end
 end
 function M.eliteProgress()
     local c = commF(); if not c then return end
     local ok, v = pcall(function() return c:InvokeServer("EliteHunter", "Progress") end)
-    if M._ui then M._ui.notify(ok and ("ความคืบหน้า Elite: " .. tostring(v)) or "Elite Hunter ผิดพลาด") end
+    if M._ui then M._ui.notify(ok and ("Tiến độ Elite: " .. tostring(v)) or "Elite Hunter Lỗi") end
 end
 function M.leviathanGate()
     local c = commF(); if not c then return end
     local ok, v = pcall(function() return c:InvokeServer("OpenLeviathanGate") end)
     if M._core then M._core.info("OpenLeviathanGate", "ok=" .. tostring(ok), tostring(v)) end
-    if M._ui then M._ui.notify(ok and v and "เปิดประตู Leviathan แล้ว" or "Leviathan ยังไม่พร้อมใช้งาน") end
+    if M._ui then M._ui.notify(ok and v and "Mở cửa Leviathan rồi" or "Leviathan Chưa sẵn sàng") end
 end
 function M.serverHop()
-    if M._ui then M._ui.notify("กำลังเปลี่ยนเซิร์ฟเวอร์...") end
+    if M._ui then M._ui.notify("Đang đổi server...") end
     pcall(function() TPS:Teleport(game.PlaceId, LP) end)
 end
 function M.pullLevers()
     local h = hrp(); if not h then return end
     local n = firePromptsNear(h.Position, 60)
-    if M._ui then M._ui.notify(n .. " พรอมต์ถูกกดใกล้ตัว") end
+    if M._ui then M._ui.notify(n .. " Gợi ý bị nhấn gần đó") end
 end
 
 function M.stop()
@@ -3866,25 +3866,25 @@ function M.init(Core, UI)
     local page = UI.page("Raids/Events")
     if not page then return M end
 
-    UI.section(page, "เรดอัตโนมัติ")
-    UI.dropdown(page, "ธาตุเรด", "ธาตุของ Microchip สำหรับปลุกพลังผลไม้", M.elements, function(s) M.config.element = s end)
-    UI.toggle(page, "เรดอัตโนมัติ", "ซื้อชิป เริ่มเรด และกำจัดศัตรูทุกเวฟ", false, function(s) M.setAutoRaid(s) end)
-    UI.button(page, "ตรวจสถานะเรด", "ตรวจสอบ NPC ของเรด", function() local v = M.raidCheck(); if M._ui then M._ui.notify("สถานะเรด: " .. tostring(v)) end end)
-    local statFrame = UI.section(page, "เรด: ยังไม่เริ่ม")
+    UI.section(page, "Tự động Raid")
+    UI.dropdown(page, "Nguyên tố Raid", "Nguyên tố của Microchip Dành cho thức tỉnh trái", M.elements, function(s) M.config.element = s end)
+    UI.toggle(page, "Tự động Raid", "Mua chip Bắt đầu Raid và tiêu diệt kẻ địch mỗi đợt", false, function(s) M.setAutoRaid(s) end)
+    UI.button(page, "Kiểm tra trạng thái Raid", "Kiểm tra NPC Đồ Raid", function() local v = M.raidCheck(); if M._ui then M._ui.notify("Trạng thái Raid: " .. tostring(v)) end end)
+    local statFrame = UI.section(page, "Raid: Chưa bắt đầu")
     M._statusLbl = statFrame and statFrame:FindFirstChildWhichIsA("TextLabel")
     function M._status(t) if M._statusLbl then M._statusLbl.Text = t end end
 
-    UI.section(page, "อีเวนต์ทะเล")
-    UI.button(page, "วาร์ปไปอีเวนต์", "ไปยังอีเวนต์ทะเลที่กำลังทำงาน", function() M.teleportEvent() end)
-    UI.button(page, "กดคันโยก / พรอมต์ใกล้ตัว", "กด ProximityPrompt ในระยะ 60 studs", function() M.pullLevers() end)
-    UI.button(page, "เปลี่ยนเซิร์ฟเวอร์", "เข้าเกมเดิมใหม่เพื่อหาเซิร์ฟเวอร์อื่น", function() M.serverHop() end)
+    UI.section(page, "Sự kiện biển")
+    UI.button(page, "Dịch chuyển tới sự kiện", "Tới sự kiện biển đang diễn ra", function() M.teleportEvent() end)
+    UI.button(page, "Gạt cần / Gợi ý gần đó", "Nhấn ProximityPrompt Trong tầm 60 studs", function() M.pullLevers() end)
+    UI.button(page, "Đổi server", "Vào lại game để tìm server khác", function() M.serverHop() end)
 
     UI.section(page, "Elite Hunter")
-    UI.button(page, "รับภารกิจ Elite Hunter", "เรียกภารกิจหรือรางวัล Elite Hunter", function() M.eliteHunter() end)
-    UI.button(page, "ความคืบหน้า Elite", "แสดงความคืบหน้าของ Elite Hunter", function() M.eliteProgress() end)
+    UI.button(page, "Nhận nhiệm vụ Elite Hunter", "Gọi nhiệm vụ hoặc phần thưởng Elite Hunter", function() M.eliteHunter() end)
+    UI.button(page, "Tiến độ Elite", "Hiển thị tiến độ của Elite Hunter", function() M.eliteProgress() end)
 
     UI.section(page, "Leviathan")
-    UI.button(page, "เปิดประตู Leviathan", "เปิดประตู Leviathan หากอีเวนต์กำลังทำงาน", function() M.leviathanGate() end)
+    UI.button(page, "Mở cửa Leviathan", "Mở cửa Leviathan Nếu sự kiện đang diễn ra", function() M.leviathanGate() end)
 
     Core.register("events", M)
     return M
@@ -3923,33 +3923,33 @@ function M.init(Core, UI)
     local page = UI.page("Extras")
     if not page then return M end
 
-    UI.section(page, "เผ่า V4")
-    UI.button(page, "ตรวจความคืบหน้า V4", "แสดงความคืบหน้าเผ่า V4", function()
+    UI.section(page, "Chủng tộc V4")
+    UI.button(page, "Kiểm tra tiến độ V4", "Hiển thị tiến độ chủng tộc V4", function()
         local ok, v = call("RaceV4Progress", "Check")
-        UI.notify(ok and ("ความคืบหน้า V4: " .. tostring(v)) or "ระบบเผ่าผิดพลาด")
+        UI.notify(ok and ("Tiến độ V4: " .. tostring(v)) or "Lỗi hệ thống chủng tộc")
     end)
-    UI.button(page, "วาร์ปไปบททดสอบ V4", "วาร์ปไปบททดสอบเผ่า V4", function() call("RaceV4Progress", "Teleport") end)
-    UI.button(page, "อัปเกรด / ปลุกพลังเผ่า", "ซื้อการอัปเกรดเผาถัดไป (V2/V3)", function()
-        call("UpgradeRace", "Buy", 2); UI.notify("ส่งคำขออัปเกรดเผ่าแล้ว")
+    UI.button(page, "Dịch chuyển tới thử thách V4", "Dịch chuyển tới thử thách chủng tộc V4", function() call("RaceV4Progress", "Teleport") end)
+    UI.button(page, "Nâng cấp / Thức tỉnh chủng tộc", "Mua nâng cấp chủng tộc tiếp theo (V2/V3)", function()
+        call("UpgradeRace", "Buy", 2); UI.notify("Đã gửi yêu cầu nâng cấp chủng tộc")
     end)
-    UI.button(page, "สุ่มเผ่าใหม่", "สุ่มเผ่าใหม่ (ต้องมีไอเท็มสุ่ม)", function()
-        call("RerollRace"); UI.notify("ส่งคำขอสุ่มเผ่าแล้ว")
+    UI.button(page, "Quay chủng tộc mới", "Quay chủng tộc mới (Phải có vật phẩm ngẫu nhiên)", function()
+        call("RerollRace"); UI.notify("Đã gửi yêu cầu quay chủng tộc")
     end)
 
-    UI.section(page, "บอสพิเศษ")
-    UI.button(page, "เรียก Cake Prince", "เรียกบอส Cake Prince", function()
+    UI.section(page, "Boss đặc biệt")
+    UI.button(page, "Gọi Cake Prince", "Gọi Boss Cake Prince", function()
         local ok = call("CakePrinceSpawner", true)
-        UI.notify(ok and "เรียก Cake Prince แล้ว" or "เรียก Cake Prince ไม่สำเร็จ")
+        UI.notify(ok and "Gọi Cake Prince rồi" or "Gọi Cake Prince Không thành công")
     end)
-    UI.toggle(page, "Cake Prince อัตโนมัติ", "เรียก Cake Prince แล้วฟาร์มต่อ", false, function(s)
-        if s then call("CakePrinceSpawner", true); task.wait(0.5); if not farmBoss("Cake Prince") then UI.notify("ไม่พบ Cake Prince ในรายชื่อบอส") end
+    UI.toggle(page, "Cake Prince Tự động", "Gọi Cake Prince rồi farm tiếp", false, function(s)
+        if s then call("CakePrinceSpawner", true); task.wait(0.5); if not farmBoss("Cake Prince") then UI.notify("Không tìm thấy Cake Prince Trong danh sách Boss") end
         else local farm = Core.modules.farm; if farm then farm.setBossFarm(false) end end
     end)
-    UI.button(page, "คุยกับ Indra", "เรียก rip_indra (บอสเรด)", function()
-        call("IndraTalk"); UI.notify("เรียก Indra แล้ว")
+    UI.button(page, "Nói chuyện với Indra", "Gọi rip_indra (Boss Raid)", function()
+        call("IndraTalk"); UI.notify("Gọi Indra rồi")
     end)
-    UI.toggle(page, "Rip Indra อัตโนมัติ", "คุยกับ Indra แล้วฟาร์ม rip_indra", false, function(s)
-        if s then call("IndraTalk"); task.wait(0.5); if not farmBoss("rip_indra") then UI.notify("ไม่พบ rip_indra ในรายชื่อบอส") end
+    UI.toggle(page, "Rip Indra Tự động", "Nói chuyện với Indra rồi farm rip_indra", false, function(s)
+        if s then call("IndraTalk"); task.wait(0.5); if not farmBoss("rip_indra") then UI.notify("Không tìm thấy rip_indra Trong danh sách Boss") end
         else local farm = Core.modules.farm; if farm then farm.setBossFarm(false) end end
     end)
 
@@ -3969,7 +3969,7 @@ local LP = Players.LocalPlayer
 local M = {}
 M.VERSION = "1.0.0"
 M._start = os.clock()
-M.sea = "ทะเล1"
+M.sea = "Biển1"
 
 local function dataVal(name)
     local ok, v = pcall(function() return LP.Data[name].Value end)
@@ -4012,23 +4012,23 @@ function M.init(Core, UI)
     local page = UI.page("Info")
     local v = {}
 
-    UI.section(page, "สคริปต์")
-    v.sea = UI.stat(page, "ทะเล")
-    v.version = UI.stat(page, "เวอร์ชัน")
-    v.executor = UI.stat(page, "ตัวรัน")
-    v.uptime = UI.stat(page, "เวลาใช้งาน")
+    UI.section(page, "Script")
+    v.sea = UI.stat(page, "Biển")
+    v.version = UI.stat(page, "Phiên bản")
+    v.executor = UI.stat(page, "Runner")
+    v.uptime = UI.stat(page, "Thời gian sử dụng")
 
-    UI.section(page, "ผู้เล่น")
-    v.level = UI.stat(page, "เลเวล")
-    v.beli = UI.stat(page, "เบลี่")
+    UI.section(page, "Người chơi")
+    v.level = UI.stat(page, "Cấp")
+    v.beli = UI.stat(page, "Beli")
     v.frag = UI.stat(page, "Fragments")
-    v.race = UI.stat(page, "เผ่า")
+    v.race = UI.stat(page, "Chủng tộc")
 
-    UI.section(page, "อุปกรณ์")
-    v.fruit = UI.stat(page, "ผลไม้")
-    v.sword = UI.stat(page, "ดาบ")
-    v.gun = UI.stat(page, "ปืน")
-    v.melee = UI.stat(page, "ต่อสู้ประชิด")
+    UI.section(page, "Trang bị")
+    v.fruit = UI.stat(page, "Trái")
+    v.sword = UI.stat(page, "Kiếm")
+    v.gun = UI.stat(page, "Súng")
+    v.melee = UI.stat(page, "Cận chiến")
 
     v.version.Text = M.VERSION
     v.executor.Text = executorName()
@@ -4039,14 +4039,14 @@ function M.init(Core, UI)
             if ok and sea then M.sea = sea; UI.setSea(sea) end
             v.sea.Text = M.sea
             v.uptime.Text = uptime()
-            v.level.Text = tostring(dataVal("เลเวล") or "?")
-            v.beli.Text = comma(dataVal("เบลี่") or 0)
+            v.level.Text = tostring(dataVal("Cấp") or "?")
+            v.beli.Text = comma(dataVal("Beli") or 0)
             v.frag.Text = comma(dataVal("Fragments") or 0)
-            v.race.Text = tostring(dataVal("เผ่า") or "?")
-            v.fruit.Text = tostring(dataVal("Devilผลไม้") or "None")
-            v.sword.Text = equipped("ดาบ")
-            v.gun.Text = equipped("ปืน")
-            v.melee.Text = equipped("ต่อสู้ประชิด")
+            v.race.Text = tostring(dataVal("Chủng tộc") or "?")
+            v.fruit.Text = tostring(dataVal("DevilTrái") or "None")
+            v.sword.Text = equipped("Kiếm")
+            v.gun.Text = equipped("Súng")
+            v.melee.Text = equipped("Cận chiến")
             task.wait(2)
         end
     end)

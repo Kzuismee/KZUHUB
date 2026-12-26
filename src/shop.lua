@@ -12,7 +12,7 @@ function M.buy(action, arg)
     end)
     if M._core then M._core.info("Shop", action, tostring(arg), "ok=" .. tostring(ok), "res=" .. tostring(res)) end
     if M._ui then
-        M._ui.notify(ok and ("ซื้อ " .. tostring(arg or action) .. " (res " .. tostring(res) .. ")") or "ร้านค้าผิดพลาด")
+        M._ui.notify(ok and ("Mua " .. tostring(arg or action) .. " (res " .. tostring(res) .. ")") or "Lỗi cửa hàng")
     end
 end
 
@@ -74,9 +74,9 @@ function M.setAutoLegendary(on)
                 local res = M.buyLegendary()
                 if M._core then M._core.info("LegendarySword", name, "res=" .. tostring(res)) end
                 if res == 1 then
-                    if M._ui then M._ui.notify("ซื้อดาบตำนานแล้ว: " .. name) end
+                    if M._ui then M._ui.notify("Đã mua kiếm huyền thoại: " .. name) end
                 elseif res == 2 then
-                    if M._ui then M._ui.notify("มีอยู่แล้ว: " .. name) end
+                    if M._ui then M._ui.notify("Đã có sẵn: " .. name) end
                     M._legendaryOn = false
                     if M._legendaryToggle then M._legendaryToggle.Set(false) end
                 end
@@ -105,7 +105,7 @@ function M.setRengoku(on)
     M._rengokuOn = on and true or false
     if not (M._rengokuOn and M._core) then return end
     local c = commF()
-    if not c then if M._ui then M._ui.notify("ไม่พบระบบร้านค้า") end return end
+    if not c then if M._ui then M._ui.notify("Không tìm thấy hệ thống cửa hàng") end return end
     M._core.spawn(function()
         local tp = M._core.modules.teleport
         while M._rengokuOn do
@@ -116,14 +116,14 @@ function M.setRengoku(on)
                 local ok, res = pcall(function() return c:InvokeServer("OpenRengoku") end)
                 if M._core then M._core.info("OpenRengoku", "ok=" .. tostring(ok), tostring(res)) end
                 if ok and res then
-                    if M._ui then M._ui.notify("เปิดหีบ Rengoku แล้ว") end
+                    if M._ui then M._ui.notify("Mở rương Rengoku rồi") end
                     M._rengokuOn = false
                     if M._rengokuToggle then M._rengokuToggle.Set(false) end
                     return
                 end
             else
                 if tp then tp.go(M.iceCastle + Vector3.new(0, 40, 0)) end
-                if M._ui then M._ui.notify("กำลังค้นหาหีบ Rengoku...") end
+                if M._ui then M._ui.notify("Đang tìm rương Rengoku...") end
             end
             task.wait(1.5)
         end
@@ -135,40 +135,40 @@ function M.init(Core, UI)
 
     local function buildShop(page, d)
         if #d.swords > 0 then
-            UI.section(page, "ดาบ")
-            for _, s in ipairs(d.swords) do UI.button(page, s, "ซื้อดาบนี้", function() M.buy("BuyItem", s) end) end
+            UI.section(page, "Kiếm")
+            for _, s in ipairs(d.swords) do UI.button(page, s, "Mua kiếm này", function() M.buy("BuyItem", s) end) end
         end
         if #d.guns > 0 then
-            UI.section(page, "ปืน")
-            for _, g in ipairs(d.guns) do UI.button(page, g, "ซื้อปืนนี้", function() M.buy("BuyItem", g) end) end
+            UI.section(page, "Súng")
+            for _, g in ipairs(d.guns) do UI.button(page, g, "Mua súng này", function() M.buy("BuyItem", g) end) end
         end
         if #d.styles > 0 then
-            UI.section(page, "วิชาต่อสู้")
-            for _, st in ipairs(d.styles) do UI.button(page, st[1], "ซื้อวิชานี้", function() M.buy(st[2], true) end) end
+            UI.section(page, "Kỹ năng chiến đấu")
+            for _, st in ipairs(d.styles) do UI.button(page, st[1], "Mua kỹ năng này", function() M.buy(st[2], true) end) end
         end
         if #d.haki > 0 then
-            UI.section(page, "ฮาคิและการเคลื่อนที่")
-            for _, h in ipairs(d.haki) do UI.button(page, h, "ซื้อ " .. h, function() M.buy("BuyHaki", h) end) end
+            UI.section(page, "Haki và di chuyển")
+            for _, h in ipairs(d.haki) do UI.button(page, h, "Mua " .. h, function() M.buy("BuyHaki", h) end) end
         end
         if #d.items > 0 then
-            UI.section(page, "เครื่องประดับ")
-            for _, it in ipairs(d.items) do UI.button(page, it, "ซื้อไอเท็มนี้", function() M.buy("BuyItem", it) end) end
+            UI.section(page, "Phụ kiện")
+            for _, it in ipairs(d.items) do UI.button(page, it, "Mua vật phẩm này", function() M.buy("BuyItem", it) end) end
         end
     end
 
     local function buildLegendary(page)
-        UI.section(page, "ดาบระดับตำนาน (ร้านสุ่ม)")
+        UI.section(page, "Kiếm huyền thoại (Shop ngẫu nhiên)")
         local want = { "Any" }
         for _, s in ipairs(M.legendary) do want[#want + 1] = s end
-        UI.dropdown(page, "ดาบเป้าหมาย", "เลือกดาบที่จะซื้อ (อะไรก็ได้ = ซื้อที่มีขาย)", want, function(sel) M._legendaryWant = sel end)
-        UI.button(page, "ซื้อ now (if present)", "ซื้อ the sword on sale right now", function()
+        UI.dropdown(page, "Kiếm mục tiêu", "Chọn kiếm để mua (Gì cũng được = Mua khi có bán)", want, function(sel) M._legendaryWant = sel end)
+        UI.button(page, "Mua now (if present)", "Mua the sword on sale right now", function()
             local name = M.legendaryOnSale()
-            if not name then UI.notify("ไม่พบร้านขายดาบตำนาน"); return end
-            if M._legendaryWant ~= "Any" and name ~= M._legendaryWant then UI.notify("กำลังขาย: " .. name .. " (ไม่ใช่เป้าหมาย)"); return end
+            if not name then UI.notify("Không tìm thấy shop bán kiếm huyền thoại"); return end
+            if M._legendaryWant ~= "Any" and name ~= M._legendaryWant then UI.notify("Đang bán: " .. name .. " (Không phải mục tiêu)"); return end
             local res = M.buyLegendary()
-            UI.notify(res == 1 and ("ซื้อแล้ว: " .. name) or res == 0 and "เงินไม่พอ" or res == 2 and "มีอยู่แล้ว" or "ของหมด")
+            UI.notify(res == 1 and ("Đã mua: " .. name) or res == 0 and "Không đủ tiền" or res == 2 and "Đã có sẵn" or "Hết hàng")
         end)
-        M._legendaryToggle = UI.toggle(page, "ซื้อดาบตำนานอัตโนมัติ", "ตรวจร้านสุ่มและซื้อเมื่อดาบปรากฏ", false, function(s) M.setAutoLegendary(s) end)
+        M._legendaryToggle = UI.toggle(page, "Tự động mua kiếm huyền thoại", "Kiểm tra shop ngẫu nhiên và mua khi kiếm xuất hiện", false, function(s) M.setAutoLegendary(s) end)
     end
 
     buildShop(UI.page("Shop"), { swords = M.swords, guns = M.guns, styles = M.styles, haki = M.haki, items = M.items })
@@ -177,8 +177,8 @@ function M.init(Core, UI)
     if shop2 then
         buildShop(shop2, M.sea2)
         buildLegendary(shop2)
-        UI.section(shop2, "ดาบพิเศษ")
-        M._rengokuToggle = UI.toggle(shop2, "Rengoku อัตโนมัติ", "ไปหีบ Ice Castle แล้วเปิดอัตโนมัติ (ปิดเองเมื่อสำเร็จ)", false, function(s) M.setRengoku(s) end)
+        UI.section(shop2, "Kiếm đặc biệt")
+        M._rengokuToggle = UI.toggle(shop2, "Rengoku Tự động", "Tới rương Ice Castle rồi tự động bật (Tự động tắt khi hoàn thành)", false, function(s) M.setRengoku(s) end)
     end
 
     local shop3 = UI.page("Shop 3")
